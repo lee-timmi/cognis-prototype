@@ -1,0 +1,171 @@
+/* ============ Cognis prototype — responsive layer ============
+   The screens were designed as fixed 1440px frames. These rules make the clickable
+   viewer (body.viewer) adapt to the visitor's screen, from wide desktop down to phones.
+
+   Everything here is scoped to `@media screen` + `body.viewer`, so the PDF/PNG/SVG export
+   (render.py, which loads the page with ?print=1 and no .viewer class) keeps the exact
+   1440px design frames.
+
+   Breakpoints
+     ≤1488px  frame fills the window (no floating card)
+     ≤1280px  small laptop   – narrower side panels, tighter page padding
+     ≤1024px  tablet         – sidebar becomes a top nav strip, side panels stack below
+     ≤768px   small tablet   – two-column grids collapse, public nav links hide
+     ≤560px   phone          – single column, smaller type, compact spacing
+   Many screens use inline style="" layouts, so some overrides need !important. */
+
+@media screen{
+  /* ---------- fluid frame ---------- */
+  body.viewer{overflow-x:hidden}
+  body.viewer .screen{width:auto;max-width:1440px}
+  body.viewer .screen img{max-width:100%}
+  body.viewer .screen [style*="width:"]{max-width:100%}   /* no fixed inline width may overflow */
+  body.viewer .grid > *,
+  body.viewer .screen [style*="display:grid"] > *{min-width:0}
+  body.viewer .row > .grow{min-width:0}
+  body.viewer .tag{white-space:nowrap}
+}
+
+/* ================= ≤1488px · frame fills the window ================= */
+@media screen and (max-width:1488px){
+  body.viewer .screen{margin:0 auto 96px;box-shadow:none}
+}
+
+/* ================= ≤1280px · small laptop ================= */
+@media screen and (max-width:1280px){
+  body.viewer .g-main{grid-template-columns:1fr 320px}
+  body.viewer .g-main2{grid-template-columns:1fr 300px}
+  body.viewer .g5{grid-template-columns:repeat(3,1fr)}
+  body.viewer .content{padding:28px 28px 40px}
+  body.viewer .topbar{padding:0 28px}
+  body.viewer .topbar .search{width:auto;flex:1;max-width:380px;min-width:0}
+  body.viewer .pnav{padding:0 32px}
+  body.viewer .pnav nav{gap:24px}
+  body.viewer .hero-in{grid-template-columns:1fr;padding:56px 40px}
+  body.viewer .collage{display:none}
+}
+
+/* ================= ≤1024px · tablet ================= */
+@media screen and (max-width:1024px){
+  /* app shell: sidebar → horizontal top nav strip */
+  body.viewer .app{grid-template-columns:1fr}
+  body.viewer .side{flex-direction:row;align-items:center;gap:4px;padding:10px 16px;overflow-x:auto;scrollbar-width:none}
+  body.viewer .side::-webkit-scrollbar{display:none}
+  body.viewer .side .brand{flex:none;padding:0 14px 0 0;margin:0 6px 0 0;border-bottom:0;border-right:1px solid var(--nav-line)}
+  body.viewer .side .brand img{width:36px}
+  body.viewer .side .brand .wm span{display:none}
+  body.viewer .side .grp{display:none}
+  body.viewer .side a.nv{flex:none;height:38px;white-space:nowrap}
+  body.viewer .side a.nv.on::before{left:12px;right:12px;top:auto;bottom:2px;width:auto;height:3px}
+  body.viewer .side .foot{flex:none;margin:0 0 0 auto;padding:0 0 0 12px;border-top:0}
+  body.viewer .side .foot > div{display:none}
+
+  /* side panels stack under the main column */
+  body.viewer .g-main,body.viewer .g-main2{grid-template-columns:1fr}
+  body.viewer .g4,body.viewer .g5{grid-template-columns:repeat(2,1fr)}
+  body.viewer .screen [style*="grid-template-columns"]{grid-template-columns:1fr!important}
+  body.viewer .screen [style*="min-height:8"],
+  body.viewer .screen [style*="min-height:9"]{min-height:0!important}
+
+  /* kanban boards scroll sideways instead of squeezing */
+  body.viewer .board,body.viewer .board[style]{grid-template-columns:repeat(3,minmax(260px,1fr))!important;overflow-x:auto;padding-bottom:6px}
+
+  /* public pages */
+  body.viewer .screen [style*="padding"][style*="64px"]{padding-left:32px!important;padding-right:32px!important}
+  body.viewer .screen [style*="margin:56px 64px"]{margin:40px 32px!important}
+  body.viewer .hero h1{font-size:clamp(32px,6vw,58px)!important}
+  body.viewer .pfoot{padding:40px 32px 28px}
+  body.viewer .pfoot .cols{grid-template-columns:1fr 1fr;gap:28px}
+
+  /* S1 conversation window */
+  body.viewer #s1 aside{border-right:0!important;border-bottom:1px solid var(--line)}
+  body.viewer #s1 [style*="flex:0 0 520px"]{flex:1 1 auto!important;min-width:0;overflow:hidden;white-space:nowrap}
+}
+
+/* ================= ≤768px · small tablet ================= */
+@media screen and (max-width:768px){
+  body.viewer .g2,body.viewer .g3,body.viewer .g4{grid-template-columns:1fr 1fr}
+  body.viewer .grid.g2{grid-template-columns:1fr}
+  body.viewer .content{padding:22px 18px 32px}
+  body.viewer .pagehd{flex-wrap:wrap;align-items:flex-start;gap:14px}
+  body.viewer .pagehd h1{font-size:28px}
+  body.viewer .screen h2.disp[style*="font-size"]{font-size:clamp(22px,5vw,30px)!important}
+  body.viewer .screen h1.disp[style*="font-size"]:not(.hero h1){font-size:clamp(26px,6vw,36px)!important}
+
+  /* topbars */
+  body.viewer .topbar{height:auto!important;min-height:60px;flex-wrap:wrap;padding:10px 18px;gap:10px}
+  body.viewer .topbar > .grow{display:none}
+  body.viewer .topbar .search{flex:1 1 180px;white-space:nowrap;overflow:hidden}
+  body.viewer .topbar .search .kbd{display:none}
+  body.viewer .topbar .term{display:none}
+
+  /* public nav */
+  body.viewer .pnav{height:68px;padding:0 18px;gap:12px}
+  body.viewer .pnav nav{display:none}
+  body.viewer .screen [style*="padding"][style*="64px"]{padding-left:18px!important;padding-right:18px!important}
+  body.viewer .screen [style*="margin:56px 64px"]{margin:32px 18px!important;padding:24px!important}
+  body.viewer .screen [style*="height:420px"]{height:260px!important}
+
+  /* filter tab bars (P1 / P1R) */
+  body.viewer .screen .row.between[style*="height:64px"]{height:auto!important;flex-wrap:wrap;row-gap:4px;padding:0 0 12px}
+  body.viewer .screen .row[style*="gap:28px;height:64px"]{max-width:100%;overflow-x:auto;gap:20px!important;scrollbar-width:none}
+  body.viewer .screen .row[style*="gap:28px;height:64px"] > *{flex:none;white-space:nowrap}
+
+  /* wrap rows that hold actions / meta so nothing runs off-screen */
+  body.viewer .screen .row.between,
+  body.viewer .screen .row.g24,
+  body.viewer .screen .row:has(> .btn){flex-wrap:wrap}
+  body.viewer .stepper{overflow-x:auto}
+
+  /* tables scroll sideways */
+  body.viewer .tbl{display:block;overflow-x:auto;white-space:nowrap}
+
+  /* modal */
+  body.viewer .scrim{align-items:start;padding:24px 14px}
+  body.viewer .modal{width:100%!important}
+
+  body.viewer .pfoot .base{flex-wrap:wrap;gap:8px}
+}
+
+/* ================= ≤560px · phone ================= */
+@media screen and (max-width:560px){
+  body.viewer{font-size:14px}
+  body.viewer .g2,body.viewer .g3,body.viewer .g4,body.viewer .g5{grid-template-columns:1fr}
+  body.viewer .content{padding:18px 14px 28px}
+  body.viewer .card .hd{padding:16px 16px 0;flex-wrap:wrap}
+  body.viewer .card .bd,body.viewer .card .bd[style]{padding:16px!important}
+  body.viewer .screen a[style*="padding:34px 36px"]{padding:24px 20px!important}
+  body.viewer .screen [style*="padding"][style*="64px"]{padding-left:14px!important;padding-right:14px!important}
+  body.viewer .screen [style*="padding:80px"],
+  body.viewer .screen [style*="padding:72px"]{padding-top:40px!important;padding-bottom:48px!important}
+  body.viewer .screen [style*="padding:44px 0 72px"]{padding:24px 14px 48px!important}
+  body.viewer .screen .row.between[style*="padding:18px 40px"]{padding:14px 16px!important}
+  body.viewer .screen [style*="width:160px;flex:none"]{width:104px!important}
+  body.viewer .screen [style*="height:420px"]{height:200px!important}
+
+  /* type */
+  body.viewer .hero h1{font-size:clamp(28px,8.4vw,40px)!important}
+  body.viewer .hero p.lead{font-size:16px}
+  body.viewer .pagehd h1{font-size:24px}
+  body.viewer .screen b.disp[style*="font-size:30px"]{font-size:24px!important}
+  body.viewer .kpi .num{font-size:30px}
+
+  /* brand / nav */
+  body.viewer .brand .wm span{display:none}
+  body.viewer .pnav .btn{padding:0 12px}
+  body.viewer .pnav .row .btn.ghost{display:none}
+  body.viewer .side .brand .wm{display:none}
+  body.viewer .side .brand{padding-right:10px}
+
+  /* stepper: show only the current step's label */
+  body.viewer .stepper .st:not(.on){font-size:0;gap:0}
+  body.viewer .stepper .ln{min-width:12px;margin:0 6px}
+
+  /* footer */
+  body.viewer .pfoot{padding:32px 18px 24px}
+  body.viewer .pfoot .cols{grid-template-columns:1fr}
+
+  /* viewer bar fits the phone width */
+  .vbar{left:8px;right:8px;bottom:8px;transform:none;padding:6px}
+  .vbar select{flex:1;min-width:0}
+}

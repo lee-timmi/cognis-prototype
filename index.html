@@ -1,0 +1,1238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cognis — Prototype Wireframes</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme-navy.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="viewer" data-theme="d">
+
+<!-- ================= Icon sprite ================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-grip" viewBox="0 0 24 24"><circle cx="9" cy="6" r="1.2"/><circle cx="15" cy="6" r="1.2"/><circle cx="9" cy="12" r="1.2"/><circle cx="15" cy="12" r="1.2"/><circle cx="9" cy="18" r="1.2"/><circle cx="15" cy="18" r="1.2"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M22 3H2l8 9.46V19l4 2v-8.54z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="8" r="3"/><path d="M6 9v6M18 11c0 4-6 3-9 6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+</defs></svg>
+
+<!-- ================= P0 · WELCOME — choose a path (before P1) ================= -->
+<section class="screen" id="p0" data-title="P0 · Welcome (choose a path)">
+  <div class="hero" style="overflow:hidden;min-height:900px">
+    <div style="position:absolute;inset:-40px -60px;display:grid;grid-template-columns:repeat(7,1fr);gap:16px;transform:rotate(-4deg);opacity:.22"><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t4"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t5"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t6"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t5"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t6"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t4"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t4"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t6"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t5"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div></div>
+    <div style="position:absolute;inset:0;background:radial-gradient(820px 460px at 50% 52%,rgba(11,44,95,.97) 40%,rgba(11,44,95,.88) 75%,rgba(11,44,95,.78) 100%)"></div>
+    <header class="pnav on-dark">
+      <div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS" style="width:46px"></div><div class="wm"><b>Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div>
+      <nav><a href="#p1">Showcase</a><a>How it works</a><a>For faculty &amp; staff</a><a>FAQ</a></nav>
+      <a class="btn ghost" href="#a1" style="color:#fff"><svg class="i sm"><use href="#i-user"/></svg>Sign in</a>
+    </header>
+    <div style="position:relative;text-align:center;padding:80px 64px 64px">
+      <div class="eyebrow">Temple University · IS&amp;T Capstone Program</div>
+      <h1 style="font-size:62px;margin-top:6px">Real campus problems,<br><em>solved by Temple students.</em></h1>
+      <p class="lead" style="margin:20px auto 0;max-width:640px">Student teams spend two semesters designing and building software for offices across Temple. What brings you here?</p>
+      <!-- two paths -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;width:980px;margin:48px auto 0;text-align:left">
+        <a href="#p1" style="background:var(--surface);color:var(--ink);border-radius:var(--r-lg);padding:34px 36px;display:flex;flex-direction:column;border-top:4px solid var(--accent)">
+          <span class="ficon" style="width:56px;height:56px;border-radius:16px;background:var(--primary-soft);color:var(--primary)"><svg class="i xl"><use href="#i-search"/></svg></span>
+          <b class="disp" style="font-size:30px;margin-top:20px">Browse the showcase</b>
+          <p class="muted mt8">See the 48 projects students have delivered, and the 6 being built right now.</p>
+          <div class="row g8 mt16 small faint"><svg class="i sm"><use href="#i-check"/></svg>No sign-in needed</div>
+          <span class="btn pri lg" style="margin-top:26px;align-self:flex-start">Explore projects <svg class="i sm"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a href="#a2" style="background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:var(--r-lg);padding:34px 36px;display:flex;flex-direction:column">
+          <span class="ficon" style="width:56px;height:56px;border-radius:16px;background:rgba(229,181,58,.18);color:var(--accent)"><svg class="i xl"><use href="#i-edit"/></svg></span>
+          <b class="disp" style="font-size:30px;margin-top:20px">Propose a project</b>
+          <p class="mt8" style="color:var(--hero-muted)">Have a campus problem a student team could solve? Tell us about it in about 15 minutes.</p>
+          <div class="row g8 mt16 small" style="color:var(--hero-muted)"><svg class="i sm"><use href="#i-lock"/></svg>Temple faculty &amp; staff · Temple email</div>
+          <span class="btn acc lg" style="margin-top:26px;align-self:flex-start">Start a proposal <svg class="i sm"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+      <div class="small mt32" style="color:var(--hero-muted)">Instructor or student? <a href="#a1" style="color:#fff;font-weight:600;text-decoration:underline">Sign in to your workspace</a></div>
+    </div>
+  </div>
+  <div class="row between" style="padding:18px 64px;background:#081F44;color:#8C93A3;font-size:12px"><span>© 2026 Temple University · College of Science &amp; Technology · Built by Team Nexus – Metis Systems</span><span>Accessibility · Privacy</span></div>
+</section>
+
+<!-- ================= P1 · PUBLIC SHOWCASE — landing (chosen Nov 30) ================= -->
+<section class="screen" id="p1" data-title="P1 · Public showcase (MAIN)">
+  <div class="hero" style="overflow:hidden">
+    <div style="position:absolute;inset:-40px -60px;display:grid;grid-template-columns:repeat(7,1fr);gap:16px;transform:rotate(-4deg);opacity:.22"><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t4"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t5"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t6"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t5"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t6"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t4"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t4"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t6"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t5"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="height:170px;border-radius:12px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div></div>
+    <div style="position:absolute;inset:0;background:radial-gradient(760px 320px at 50% 55%,rgba(11,44,95,.97) 40%,rgba(11,44,95,.88) 75%,rgba(11,44,95,.78) 100%)"></div>
+    <header class="pnav on-dark">
+      <div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS" style="width:46px"></div><div class="wm"><b>Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div>
+      <nav><a class="on" href="#p1">Showcase</a><a>How it works</a><a>For faculty &amp; staff</a><a>FAQ</a></nav>
+      <div class="row"><a class="btn ghost" href="#a1" style="color:#fff">Sign in</a><a class="btn acc" href="#a2"><svg class="i sm"><use href="#i-edit"/></svg>Propose a project</a></div>
+    </header>
+    <div style="position:relative;text-align:center;padding:72px 64px 88px">
+      <div class="eyebrow">48 projects · 31 campus partners · 6 in progress</div>
+      <h1 style="font-size:58px;margin-top:6px">Find the project that sparks <em>your</em> next idea</h1>
+      <div class="row" style="width:720px;margin:36px auto 0;background:var(--surface);border-radius:999px;padding:8px 8px 8px 26px;gap:14px">
+        <span class="faint"><svg class="i "><use href="#i-search"/></svg></span><span class="faint grow" style="text-align:left;font-size:16px">Search projects, departments or topics</span>
+        <a class="btn acc" href="#p1r" style="border-radius:999px;height:48px;padding:0 28px">Search</a>
+      </div>
+    </div>
+  </div>
+  <!-- filter tab bar: type as tabs, department / year / sort as quiet text menus -->
+  <div style="padding:0 64px;background:var(--surface);border-bottom:1px solid var(--line)">
+    <div class="row between" style="height:64px">
+      <div class="row" style="gap:28px;height:64px;font-weight:600;font-size:14.5px;color:var(--ink-2)">
+        <span style="height:64px;display:flex;align-items:center;color:var(--primary);box-shadow:inset 0 -3px 0 var(--accent)">All projects</span>
+        <a href="#p1r">Web apps</a><a href="#p1r">Dashboards</a><a href="#p1r">Mobile</a><a href="#p1r">Automation</a>
+      </div>
+      <div class="row small" style="gap:24px;color:var(--ink-2)"><span class="row g8">Department <svg class="i sm"><use href="#i-down"/></svg></span><span class="row g8">Year <svg class="i sm"><use href="#i-down"/></svg></span><span class="row g8">Sort: Newest <svg class="i sm"><use href="#i-down"/></svg></span></div>
+    </div>
+  </div>
+  <div style="padding:48px 64px 8px">
+    <div class="row between"><div><div class="eyebrow">Start with these</div><h2 class="disp" style="font-size:30px;margin-top:6px">Three projects worth a look</h2></div><a class="link" href="#p1r">Or browse all 48 <svg class="i sm"><use href="#i-arrow"/></svg></a></div>
+    <div class="grid g3 mt20" style="gap:24px">
+      <a class="card" href="#p2" style="overflow:hidden"><div style="height:220px"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="padding:20px 22px"><span class="chip s-acc">★ Featured</span><b class="disp" style="font-size:21px;display:block;margin-top:10px">Owl Pantry Inventory</b><div class="small faint">Student Affairs · 2026</div><p class="small muted mt8">Real-time stock tracking and donation intake for the campus food pantry.</p></div></a>
+      <a class="card" href="#p2" style="overflow:hidden"><div style="height:220px"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="padding:20px 22px"><span class="chip s-info">In progress</span><b class="disp" style="font-size:21px;display:block;margin-top:10px">Sustainability Data Dashboard</b><div class="small faint">Office of Sustainability · 2027</div><p class="small muted mt8">Energy and waste data for every campus building, shared publicly.</p></div></a>
+      <a class="card" href="#p2" style="overflow:hidden"><div style="height:220px"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="padding:20px 22px"><span class="chip s-ok">Most viewed</span><b class="disp" style="font-size:21px;display:block;margin-top:10px">Alumni Mentor Match</b><div class="small faint">Alumni Relations · 2025</div><p class="small muted mt8">Pairs students with alumni mentors by major, goals and availability.</p></div></a>
+    </div>
+  </div>
+  <!-- propose strip -->
+  <div style="margin:56px 64px 64px;background:var(--hero-bg);border-radius:var(--r-lg);padding:32px 40px;color:#fff;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center">
+    <div><div class="eyebrow" style="color:var(--accent)">For Temple faculty &amp; staff</div><h2 class="disp" style="font-size:28px;margin-top:6px">Propose a project for Spring 2027</h2>
+      <div class="row g24 mt12 small" style="color:var(--hero-muted)"><span class="row g8"><svg class="i sm"><use href="#i-edit"/></svg>Describe the need</span><span class="row g8"><svg class="i sm"><use href="#i-shield"/></svg>Instructor shapes the scope</span><span class="row g8"><svg class="i sm"><use href="#i-grad"/></svg>A team builds it</span></div></div>
+    <a class="btn acc lg" href="#a2">Start a proposal <svg class="i sm"><use href="#i-arrow"/></svg></a>
+  </div>
+  <footer class="pfoot"><div class="cols"><div><div class="brand on-dark"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS" style="width:40px"></div><div class="wm"><b style="font-size:20px">Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div><p class="mt16" style="max-width:340px">The intake, tracking and showcase system for Temple University's IS&amp;T capstone program.</p></div><div><h5>Explore</h5><ul><li>Project showcase</li><li>How it works</li><li>FAQ</li></ul></div><div><h5>Faculty &amp; staff</h5><ul><li>Propose a project</li><li>Proposal guide</li><li>Sign in</li></ul></div><div><h5>Contact</h5><ul><li>IS&amp;T Capstone Program</li><li>College of Science &amp; Technology</li><li>Philadelphia, PA</li></ul></div></div><div class="base"><span>© 2026 Temple University · Built by Team Nexus – Metis Systems</span><span>Accessibility · Privacy</span></div></footer>
+</section>
+
+<!-- ================= P1R · SHOWCASE SEARCH RESULTS (chosen Nov 30) ================= -->
+<section class="screen" id="p1r" data-title="P1R · Showcase search results">
+  <div class="hero">
+    <header class="pnav on-dark">
+      <div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS" style="width:46px"></div><div class="wm"><b>Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div>
+      <nav><a class="on" href="#p1">Showcase</a><a>How it works</a><a>For faculty &amp; staff</a><a>FAQ</a></nav>
+      <div class="row"><a class="btn ghost" href="#a1" style="color:#fff">Sign in</a><a class="btn acc" href="#a2"><svg class="i sm"><use href="#i-edit"/></svg>Propose a project</a></div>
+    </header>
+    <div class="row" style="padding:22px 64px 26px;gap:20px">
+      <a class="link" href="#p1" style="color:#C9D4E8"><svg class="i sm"><use href="#i-back"/></svg>Showcase home</a>
+      <div class="row grow" style="max-width:720px;background:var(--surface);border-radius:999px;padding:6px 6px 6px 22px;gap:12px;color:var(--ink)">
+        <span class="faint"><svg class="i "><use href="#i-search"/></svg></span><span class="grow" style="font-size:15.5px">scheduling</span><span class="faint"><svg class="i sm"><use href="#i-x"/></svg></span>
+        <span class="btn acc" style="border-radius:999px;height:42px;padding:0 24px">Search</span>
+      </div>
+    </div>
+  </div>
+  <!-- filter tab bar: type as tabs, department / year / sort as quiet text menus -->
+  <div style="padding:0 64px;background:var(--surface);border-bottom:1px solid var(--line)">
+    <div class="row between" style="height:64px">
+      <div class="row" style="gap:28px;height:64px;font-weight:600;font-size:14.5px;color:var(--ink-2)">
+        <span style="height:64px;display:flex;align-items:center;color:var(--primary);box-shadow:inset 0 -3px 0 var(--accent)">All projects</span>
+        <span>Web apps</span><span>Dashboards</span><span>Mobile</span><span>Automation</span>
+      </div>
+      <div class="row small" style="gap:24px;color:var(--ink-2)"><span class="row g8">Department <svg class="i sm"><use href="#i-down"/></svg></span><span class="row g8">Year <svg class="i sm"><use href="#i-down"/></svg></span><span class="row g8">Sort: Newest <svg class="i sm"><use href="#i-down"/></svg></span></div>
+    </div>
+  </div>
+  <div style="padding:28px 64px 8px">
+    <div class="row between"><div class="row g8"><b>9 results</b><span class="small muted">for "scheduling"</span><span class="chip s-pri" style="margin-left:8px">Student Affairs <svg class="i sm"><use href="#i-x"/></svg></span><span class="link small" style="margin-left:4px">Clear filters</span></div>
+      <div class="row g8" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:3px"><span class="btn sm pri"><svg class="i sm"><use href="#i-grid"/></svg>Grid</span><span class="btn sm ghost" style="color:var(--ink-2)"><svg class="i sm"><use href="#i-list"/></svg>List</span></div></div>
+    <div class="grid g3 mt20" style="gap:24px">
+      <a class="card" href="#p2" style="overflow:hidden"><div style="height:170px"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="padding:16px 18px"><div class="row between"><b class="disp" style="font-size:18px">Advising Appointment Hub</b><span class="chip s-info">In progress</span></div><div class="tiny faint">Academic Advising · 2027</div><p class="tiny muted mt8">Students book advising <mark style="background:var(--accent-soft)">schedul</mark>es online instead of by email.</p></div></a>
+      <a class="card" href="#p2" style="overflow:hidden"><div style="height:170px"><div class="thumb t5"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="padding:16px 18px"><div class="row between"><b class="disp" style="font-size:18px">Makerspace Booking</b><span class="chip s-ok">Delivered</span></div><div class="tiny faint">Charles Library · 2025</div><p class="tiny muted mt8">Reserve 3D printers and laser cutters with a <mark style="background:var(--accent-soft)">schedul</mark>ing calendar.</p></div></a>
+      <a class="card" href="#p2" style="overflow:hidden"><div style="height:170px"><div class="thumb t6"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="padding:16px 18px"><div class="row between"><b class="disp" style="font-size:18px">Study Room Finder</b><span class="chip s-ok">Delivered</span></div><div class="tiny faint">Campus Facilities · 2025</div><p class="tiny muted mt8">Live room availability, plus <mark style="background:var(--accent-soft)">schedul</mark>ed holds for groups.</p></div></a>
+      <a class="card" href="#p2" style="overflow:hidden"><div style="height:170px"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div style="padding:16px 18px"><div class="row between"><b class="disp" style="font-size:18px">Event Check-in Kiosk</b><span class="chip s-ok">Delivered</span></div><div class="tiny faint">Student Activities · 2026</div></div></a>
+      <a class="card" href="#p2" style="overflow:hidden"><div style="height:170px"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="padding:16px 18px"><div class="row between"><b class="disp" style="font-size:18px">Orientation Planner</b><span class="chip s-ok">Delivered</span></div><div class="tiny faint">Student Affairs · 2024</div></div></a>
+      <div class="card" style="padding:26px;background:var(--primary-soft);border:0;display:flex;flex-direction:column;justify-content:center"><b class="disp" style="font-size:20px">Not quite what you need?</b><p class="small muted mt8">If your office has a scheduling problem, a student team could build it.</p><a class="btn pri mt16" href="#a2" style="align-self:flex-start">Propose a project <svg class="i sm"><use href="#i-arrow"/></svg></a></div>
+    </div>
+    <div class="row mt24" style="justify-content:center"><span class="btn sec">Show 3 more results</span></div>
+  </div>
+  <div style="height:48px"></div>
+  <footer class="pfoot"><div class="cols"><div><div class="brand on-dark"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS" style="width:40px"></div><div class="wm"><b style="font-size:20px">Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div><p class="mt16" style="max-width:340px">The intake, tracking and showcase system for Temple University's IS&amp;T capstone program.</p></div><div><h5>Explore</h5><ul><li>Project showcase</li><li>How it works</li><li>FAQ</li></ul></div><div><h5>Faculty &amp; staff</h5><ul><li>Propose a project</li><li>Proposal guide</li><li>Sign in</li></ul></div><div><h5>Contact</h5><ul><li>IS&amp;T Capstone Program</li><li>College of Science &amp; Technology</li><li>Philadelphia, PA</li></ul></div></div><div class="base"><span>© 2026 Temple University · Built by Team Nexus – Metis Systems</span><span>Accessibility · Privacy</span></div></footer>
+</section>
+
+<!-- ================= P2 · PROJECT DETAIL ================= -->
+<section class="screen" id="p2" data-title="P2 · Public project detail">
+  <header class="pnav">
+    <div class="brand"><img src="css/img/metis-logo.png" alt="METIS" style="width:46px"><div class="wm"><b>Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div>
+    <nav><a class="on" href="#p1">Showcase</a><a href="#p1">How it works</a><a href="#p1">For faculty &amp; staff</a><a href="#p1">FAQ</a></nav>
+    <a class="btn pri" href="#a1"><svg class="i sm"><use href="#i-user"/></svg>Sign in</a>
+  </header>
+  <div style="padding:36px 64px 72px">
+    <a class="crumb" href="#p1"><svg class="i sm"><use href="#i-back"/></svg> Showcase <span>/</span> <b>Owl Pantry Inventory</b></a>
+    <div style="display:grid;grid-template-columns:1fr 360px;gap:48px;margin-top:22px">
+      <div>
+        <div class="row g8"><span class="chip s-ok"><span class="dot"></span>Delivered</span><span class="tag">Web app</span><span class="tag">Spring 2026</span><span class="tag">Fall 2025 – Spring 2026</span></div>
+        <h1 class="disp" style="font-size:46px;margin-top:16px;line-height:1.08">Owl Pantry Inventory</h1>
+        <p class="muted" style="font-size:17px;margin-top:12px;max-width:720px">Real-time stock tracking, donation intake and volunteer shift sign-up for Temple's campus food pantry — replacing three spreadsheets and a whiteboard.</p>
+        <div class="card mt24" style="overflow:hidden;height:420px"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div>
+        <div class="row g8 mt12"><div class="card" style="width:120px;height:76px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div class="card" style="width:120px;height:76px;overflow:hidden"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div class="card" style="width:120px;height:76px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div></div>
+        <div class="grid g2 mt32" style="gap:32px">
+          <div><div class="eyebrow">The problem</div><p class="mt8" style="font-size:15px">Pantry staff counted stock by hand twice a week. Donations weren't logged, so shelves ran empty before anyone noticed and students made wasted trips.</p></div>
+          <div><div class="eyebrow">What the team built</div><p class="mt8" style="font-size:15px">A responsive web app with barcode check-in, low-stock alerts, a public "what's on the shelf" page and a volunteer scheduler that syncs with Outlook.</p></div>
+        </div>
+        <div class="grid g3 mt32">
+          <div class="card kpi ind"><div class="lbl">Weekly stock-count time</div><div class="num">−80%</div><div class="sub">from 5 hrs to 1 hr</div></div>
+          <div class="card kpi ind gold"><div class="lbl">Donations logged</div><div class="num">2,400+</div><div class="sub">first semester live</div></div>
+          <div class="card kpi ind"><div class="lbl">Empty-shelf days</div><div class="num">0</div><div class="sub">since launch in March</div></div>
+        </div>
+      </div>
+      <aside class="col g20">
+        <div class="card rule"><div class="bd" style="padding-top:22px">
+          <div class="eyebrow">Client</div><div class="row mt8"><span class="avatar av2">SA</span><div><b>Student Affairs</b><div class="small muted">Cherry Pantry program</div></div></div>
+          <div class="divider mt16"></div>
+          <div class="eyebrow mt16">Student team</div>
+          <div class="col g8 mt8 small"><div class="row"><span class="avatar sm av1">KM</span>Kayla M. · Project lead</div><div class="row"><span class="avatar sm av2">RS</span>Ravi S. · Back end</div><div class="row"><span class="avatar sm av3">DL</span>Dana L. · UX &amp; front end</div><div class="row"><span class="avatar sm av4">TN</span>Tomás N. · QA &amp; docs</div></div>
+          <div class="divider mt16"></div>
+          <div class="eyebrow mt16">Built with</div>
+          <div class="row wrap g8 mt8"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Azure</span></div>
+        </div></div>
+        <div class="card"><div class="hd"><div><h3>Public documents</h3></div></div><div class="bd">
+          <div class="li"><span class="ficon f-pdf">PDF</span><div class="grow"><b class="small">User manual</b><div class="tiny faint">2.1 MB</div></div><svg class="i sm"><use href="#i-ext"/></svg></div>
+          <div class="li"><span class="ficon f-ppt">PPT</span><div class="grow"><b class="small">Final presentation</b><div class="tiny faint">8.4 MB</div></div><svg class="i sm"><use href="#i-ext"/></svg></div>
+        </div></div>
+        <div class="card" style="background:var(--primary-soft);border-color:transparent"><div class="bd" style="padding-top:22px"><b class="disp" style="font-size:18px">Want something like this?</b><p class="small muted mt4">Temple faculty and staff can propose a project for an upcoming term.</p><a class="btn pri mt16" href="#a1">Propose a project <svg class="i sm"><use href="#i-arrow"/></svg></a></div></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= A1 · SIGN IN ================= -->
+<section class="screen" id="a1" data-title="A1 · Sign in">
+  <div style="display:grid;grid-template-columns:1fr 1fr;min-height:960px">
+    <div class="hero" style="padding:48px 64px;display:flex;flex-direction:column">
+      <div class="brand on-dark"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS" style="width:46px"></div><div class="wm"><b>Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div>
+      <div style="margin-top:auto">
+        <div class="eyebrow">One place for the whole capstone</div>
+        <h1 style="font-size:46px">Propose it. Build it. <em>Show it off.</em></h1>
+        <div class="col g16 mt32">
+          <div class="row" style="align-items:flex-start"><span class="avatar av2"><svg class="i sm"><use href="#i-brief"/></svg></span><div><b>Faculty &amp; staff</b><div class="small" style="color:var(--hero-muted)">Submit proposals and follow them through delivery.</div></div></div>
+          <div class="row" style="align-items:flex-start"><span class="avatar av1"><svg class="i sm"><use href="#i-shield"/></svg></span><div><b>Instructors</b><div class="small" style="color:var(--hero-muted)">Review ideas, plan the queue and track every team.</div></div></div>
+          <div class="row" style="align-items:flex-start"><span class="avatar av4"><svg class="i sm"><use href="#i-grad"/></svg></span><div><b>Students</b><div class="small" style="color:var(--hero-muted)">See your project, upload deliverables, talk with your client.</div></div></div>
+        </div>
+      </div>
+      <div class="small" style="margin-top:56px;color:var(--hero-muted)">Temple University · College of Science &amp; Technology</div>
+    </div>
+    <div style="display:grid;place-items:center;background:var(--surface)">
+      <div style="width:420px">
+        <a class="link" href="#p1"><svg class="i sm"><use href="#i-back"/></svg> Back to showcase</a>
+        <h2 class="disp" style="font-size:34px;margin-top:28px">Sign in to Cognis</h2>
+        <p class="muted mt4">Use your Temple University email.</p>
+        <div class="col g16 mt32">
+          <div class="field"><label>Temple email</label><div class="inp focus"><svg class="i sm"><use href="#i-mail"/></svg>jordan.lee@temple.edu</div></div>
+          <div class="field"><label class="row between">Password <a class="link" style="font-size:12.5px">Forgot password?</a></label><div class="inp"><svg class="i sm"><use href="#i-lock"/></svg>••••••••••••<span style="margin-left:auto"><svg class="i sm"><use href="#i-eye"/></svg></span></div></div>
+          <label class="row small"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Keep me signed in on this device</label>
+          <a class="btn pri lg" href="#c1" style="justify-content:center">Sign in</a>
+        </div>
+        <div class="row mt24 small faint" style="gap:10px"><span class="divider grow"></span>or<span class="divider grow"></span></div>
+        <div class="card mt24" style="padding:16px 18px;box-shadow:none"><div class="row" style="align-items:flex-start"><span style="color:var(--primary)"><svg class="i "><use href="#i-brief"/></svg></span><div class="small"><b>New faculty or staff?</b> <a class="link" href="#a2">Create an account</a><div class="faint mt4">Students: your instructor sends your invite — use the link in that email to set a password.</div></div></div></div>
+        <div class="row mt24 tiny faint"><svg class="i sm"><use href="#i-shield"/></svg> Sign-in details are stored separately from your profile and encrypted.</div>
+        <div class="row mt12 tiny faint">Demo routes →&nbsp;<a class="link" href="#c1" style="font-size:11.5px">Client</a>·<a class="link" href="#i1" style="font-size:11.5px">Instructor</a>·<a class="link" href="#st1" style="font-size:11.5px">Student</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= A2 · CREATE ACCOUNT ================= -->
+<section class="screen" id="a2" data-title="A2 · Create account — 2 Role">
+  <header class="pnav"><div class="brand"><img src="css/img/metis-logo.png" alt="METIS" style="width:46px"><div class="wm"><b>Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div><span class="small muted">Already have an account? <a class="link" href="#a1">Sign in</a></span></header>
+  <div style="padding:44px 0 72px;display:grid;justify-items:center">
+    <div style="width:860px">
+      <div class="stepper">
+        <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Account</div><div class="ln done"></div>
+        <div class="st on"><span class="n">2</span>Your role</div><div class="ln"></div>
+        <div class="st"><span class="n">3</span>Profile</div><div class="ln"></div>
+        <div class="st"><span class="n">4</span>Ready</div>
+      </div>
+      <div class="card mt32"><div class="bd" style="padding:36px 40px">
+        <div class="eyebrow">Step 2 of 4</div>
+        <h2 class="disp" style="font-size:30px;margin-top:6px">How will you use Cognis?</h2>
+        <p class="muted mt4">This sets what you see after you sign in. You can hold more than one role — instructors can also submit proposals.</p>
+        <div class="grid g3 mt24" style="gap:16px">
+          <div class="card" style="padding:20px;border:2px solid var(--primary);box-shadow:0 0 0 4px var(--primary-soft)"><div class="row between"><span class="avatar av2"><svg class="i sm"><use href="#i-brief"/></svg></span><span class="radio on"></span></div><b style="display:block;margin-top:14px;font-size:16px">Faculty / staff client</b><p class="small muted mt4">Propose projects for your department and work with a student team.</p></div>
+          <div class="card" style="padding:20px"><div class="row between"><span class="avatar av1"><svg class="i sm"><use href="#i-shield"/></svg></span><span class="radio"></span></div><b style="display:block;margin-top:14px;font-size:16px">Capstone instructor</b><p class="small muted mt4">Review proposals and manage teams. Needs admin approval.</p></div>
+          <div class="card" style="padding:20px;opacity:.6"><div class="row between"><span class="avatar av4"><svg class="i sm"><use href="#i-grad"/></svg></span><svg class="i sm"><use href="#i-lock"/></svg></div><b style="display:block;margin-top:14px;font-size:16px">Student</b><p class="small muted mt4">Students join by invite from their instructor, not here.</p></div>
+        </div>
+      </div>
+      <div class="row between" style="padding:18px 40px;border-top:1px solid var(--line);background:var(--surface-2)"><a class="btn ghost" href="#a1"><svg class="i sm"><use href="#i-back"/></svg>Back</a><div class="row"><span class="small faint">You can change this later in Settings</span><a class="btn pri" href="#a2b">Continue <svg class="i sm"><use href="#i-arrow"/></svg></a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= A2b · PROFILE ================= -->
+<section class="screen" id="a2b" data-title="A2b · Create account — 3 Profile">
+  <header class="pnav"><div class="brand"><img src="css/img/metis-logo.png" alt="METIS" style="width:46px"><div class="wm"><b>Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div><span class="small muted">Already have an account? <a class="link" href="#a1">Sign in</a></span></header>
+  <div style="padding:44px 0 72px;display:grid;justify-items:center">
+    <div style="width:860px">
+      <div class="stepper">
+        <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Account</div><div class="ln done"></div>
+        <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Your role</div><div class="ln done"></div>
+        <div class="st on"><span class="n">3</span>Profile</div><div class="ln "></div>
+        <div class="st"><span class="n">4</span>Ready</div>
+      </div>
+      <div class="card mt32"><div class="bd" style="padding:36px 40px">
+        <div class="eyebrow">Step 3 of 4</div>
+        <h2 class="disp" style="font-size:30px;margin-top:6px">Tell us about you</h2>
+        <p class="muted mt4">Instructors use this to route your proposal and to know who to contact.</p>
+        <div class="grid g2 mt24" style="gap:18px 20px">
+          <div class="field"><label>First name *</label><div class="inp">Jordan</div></div>
+          <div class="field"><label>Last name *</label><div class="inp">Lee</div></div>
+          <div class="field"><label>Department *</label><div class="inp focus">Student Affairs<span style="margin-left:auto"><svg class="i sm"><use href="#i-down"/></svg></span></div></div>
+          <div class="field"><label>Job title *</label><div class="inp">Assistant Director, Student Services</div></div>
+          <div class="field"><label>Phone <i>Optional</i></label><div class="inp ph">(215) 000-0000</div></div>
+          <div class="field"><label>Temple email</label><div class="inp" style="background:var(--surface-2)"><svg class="i sm"><use href="#i-check"/></svg>jordan.lee@temple.edu · verified</div></div>
+        </div>
+        <div class="divider mt24"></div>
+        <div class="eyebrow mt20">Email me when…</div>
+        <div class="col g12 mt12 small">
+          <div class="row"><span class="toggle on"></span>An instructor comments on my proposal</div>
+          <div class="row"><span class="toggle on"></span>My proposal's status changes</div>
+          <div class="row"><span class="toggle"></span>A student team starts on my project</div>
+        </div>
+      </div>
+      <div class="row between" style="padding:18px 40px;border-top:1px solid var(--line);background:var(--surface-2)"><a class="btn ghost" href="#a2"><svg class="i sm"><use href="#i-back"/></svg>Back</a><div class="row"><span class="small faint">* required</span><a class="btn pri" href="#a2c">Continue <svg class="i sm"><use href="#i-arrow"/></svg></a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= A2c · READY ================= -->
+<section class="screen" id="a2c" data-title="A2c · Create account — 4 Ready">
+  <header class="pnav"><div class="brand"><img src="css/img/metis-logo.png" alt="METIS" style="width:46px"><div class="wm"><b>Cognis</b><span>IS&amp;T CAPSTONE SHOWCASE</span></div></div><span class="small muted">Already have an account? <a class="link" href="#a1">Sign in</a></span></header>
+  <div style="padding:44px 0 72px;display:grid;justify-items:center">
+    <div style="width:860px">
+      <div class="stepper">
+        <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Account</div><div class="ln done"></div>
+        <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Your role</div><div class="ln done"></div>
+        <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Profile</div><div class="ln done"></div>
+        <div class="st on"><span class="n">4</span>Ready</div>
+      </div>
+      <div class="card mt32" style="text-align:center"><div class="bd" style="padding:48px 56px">
+        <span class="ficon" style="width:72px;height:72px;border-radius:50%;background:var(--ok-bg);color:var(--ok);margin:0 auto"><svg class="i xl"><use href="#i-check"/></svg></span>
+        <h2 class="disp" style="font-size:34px;margin-top:20px">You're all set, Jordan</h2>
+        <p class="muted mt8">Your account is ready. Here's what you can do next.</p>
+        <div class="card mt24" style="text-align:left;box-shadow:none;background:var(--surface-2)"><div class="bd" style="padding:18px 22px">
+          <div class="row between small"><span class="faint">Role</span><b>Faculty / staff client</b></div>
+          <div class="row between small mt8"><span class="faint">Department</span><b>Student Affairs</b></div>
+          <div class="row between small mt8"><span class="faint">Email updates</span><b>Comments · status changes</b></div>
+        </div></div>
+        <div class="grid g3 mt24" style="text-align:left">
+          <div class="card" style="padding:18px"><span class="chip s-pri">1</span><b class="small" style="display:block;margin-top:10px">Read the proposal guide</b><p class="tiny muted mt4">3 minutes, with examples of good scope</p></div>
+          <div class="card" style="padding:18px"><span class="chip s-pri">2</span><b class="small" style="display:block;margin-top:10px">Submit your idea</b><p class="tiny muted mt4">About 15 minutes · saves as you go</p></div>
+          <div class="card" style="padding:18px"><span class="chip s-pri">3</span><b class="small" style="display:block;margin-top:10px">Track it here</b><p class="tiny muted mt4">Status, comments and decisions in one place</p></div>
+        </div>
+        <div class="row mt32" style="justify-content:center;gap:12px"><a class="btn sec lg" href="#a3">Go to my dashboard</a><a class="btn pri lg" href="#c2">Start my first proposal <svg class="i sm"><use href="#i-arrow"/></svg></a></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= A3 · WELCOME ================= -->
+<section class="screen" id="a3" data-title="A3 · Welcome checklist (first run)">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv on" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="card hero" style="padding:36px 40px;background:var(--hero-bg);color:var(--hero-ink);border:0;position:relative;overflow:hidden">
+          <div class="eyebrow" style="color:var(--accent)">Welcome to Cognis</div>
+          <h1 class="disp" style="font-size:36px;margin-top:8px">Hi Jordan — let's get your first idea in front of an instructor.</h1>
+          <p style="color:var(--hero-muted);margin-top:10px;max-width:640px">Most proposals take about 15 minutes. Your work saves as a draft automatically, so you can stop and come back.</p>
+          <div class="row mt24 g16"><a class="btn lg acc" href="#c2">Start my proposal <svg class="i sm"><use href="#i-arrow"/></svg></a><a class="btn lg light" href="#p1">See past projects</a></div>
+        </div>
+        <div class="grid g-main mt24">
+          <div class="card"><div class="hd"><div><h3>Getting started</h3><p>2 of 5 done</p></div><div style="width:160px" class="bar mt8"><span style="width:40%"></span></div></div>
+            <div class="bd">
+              <div class="li"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><div class="grow"><b>Create your account</b><div class="small faint">Temple email verified</div></div><span class="chip s-ok">Done</span></div>
+              <div class="li"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><div class="grow"><b>Complete your profile</b><div class="small faint">Department and title help instructors route your idea</div></div><span class="chip s-ok">Done</span></div>
+              <div class="li"><span class="check"></span><div class="grow"><b>Read "What makes a strong proposal"</b><div class="small faint">3-minute guide with examples of good scope</div></div><a class="btn sm sec">Open guide</a></div>
+              <div class="li"><span class="check"></span><div class="grow"><b>Submit your first proposal</b><div class="small faint">Title, problem, goals, expected outcome</div></div><a class="btn sm pri" href="#c2">Start</a></div>
+              <div class="li"><span class="check"></span><div class="grow"><b>Choose email updates</b><div class="small faint">Get notified when an instructor comments or decides</div></div><span class="toggle on"></span></div>
+            </div>
+          </div>
+          <div class="card rule"><div class="hd"><div><h3>What happens after you submit</h3></div></div>
+            <div class="bd"><div class="tl">
+              <div class="it cur p"><span class="nd"></span><div class="tt">Submitted</div><div class="ds">You get a confirmation with a reference ID</div></div>
+              <div class="it"><span class="nd"></span><div class="tt">Instructor review · ~1 week</div><div class="ds">They may ask for more details</div></div>
+              <div class="it"><span class="nd"></span><div class="tt">Decision</div><div class="ds">Approved, or feedback on why not</div></div>
+              <div class="it"><span class="nd"></span><div class="tt">Project queue</div><div class="ds">Waits for a term with an open team</div></div>
+              <div class="it"><span class="nd"></span><div class="tt">Two semesters of work</div><div class="ds">Design, then build &amp; deliver</div></div>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C1 · CLIENT HOME ================= -->
+<section class="screen" id="c1" data-title="C1 · Client home / My proposals">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv on" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd">
+          <div><div class="crumb">Workspace <span>/</span> <b>Home</b></div><h1>Good morning, Jordan</h1><p>Here's where each of your capstone ideas stands.</p></div>
+          <a class="btn pri lg" href="#c2"><svg class="i sm"><use href="#i-plus"/></svg>New proposal</a>
+        </div>
+        <div class="banner warn"><span class="ic"><svg class="i "><use href="#i-flag"/></svg></span><div class="grow"><b>Action needed — Lab Equipment Checkout needs more details.</b> Dr. Maya Patel asked about which labs are in the pilot and who maintains the equipment list. <span class="faint">Requested Nov 28</span></div><a class="btn sm pri" href="#c4">Add details</a></div>
+        <div class="grid g4 mt20">
+          <div class="card kpi ind"><span class="ic"><svg class="i "><use href="#i-file"/></svg></span><div class="lbl">Drafts</div><div class="num">1</div><div class="sub">Autosaved 2 days ago</div></div>
+          <div class="card kpi ind"><span class="ic"><svg class="i "><use href="#i-eye"/></svg></span><div class="lbl">In review</div><div class="num">2</div><div class="sub">Avg. 6 days to decision</div></div>
+          <div class="card kpi ind gold"><span class="ic" style="background:var(--warn-bg);color:var(--warn)"><svg class="i "><use href="#i-flag"/></svg></span><div class="lbl">Needs more info</div><div class="num">1</div><div class="sub">Waiting on you</div></div>
+          <div class="card kpi ind"><span class="ic" style="background:var(--ok-bg);color:var(--ok)"><svg class="i "><use href="#i-check"/></svg></span><div class="lbl">Approved &amp; queued</div><div class="num">1</div><div class="sub">Spring 2027 target</div></div>
+        </div>
+        <div class="grid g-main mt20">
+          <div class="card" style="overflow:hidden"><div class="hd" style="padding-bottom:16px"><div><h3>My proposals</h3><p>Everything you've submitted, newest first</p></div><div class="row"><span class="filter on">All</span><span class="filter">Open</span><span class="filter">Closed</span></div></div>
+            <table class="tbl">
+              <tr><th>Proposal</th><th>Version</th><th>Status</th><th>Last activity</th><th></th></tr>
+              <tr class="hl"><td><div class="t">Lab Equipment Checkout</div><div class="s">REF P-2026-031 · College of Engineering</div></td><td>v2</td><td><span class="chip s-warn"><span class="dot"></span>Needs more info</span></td><td class="small muted">Comment from Dr. Patel<br><span class="faint">Nov 28</span></td><td><a class="link" href="#c4">Open <svg class="i sm"><use href="#i-chev"/></svg></a></td></tr>
+              <tr><td><div class="t">Campus Resource Finder</div><div class="s">REF P-2026-034 · Student Affairs</div></td><td>v1</td><td><span class="chip s-info"><span class="dot"></span>Under review</span></td><td class="small muted">Reviewer assigned<br><span class="faint">Nov 25</span></td><td><a class="link" href="#c4">Open <svg class="i sm"><use href="#i-chev"/></svg></a></td></tr>
+              <tr><td><div class="t">Advising Appointment Hub</div><div class="s">REF P-2026-029 · Academic Advising</div></td><td>v3</td><td><span class="chip s-ok"><span class="dot"></span>Approved · Queued #2</span></td><td class="small muted">Added to queue<br><span class="faint">Nov 12</span></td><td><a class="link" href="#c4">Open <svg class="i sm"><use href="#i-chev"/></svg></a></td></tr>
+              <tr><td><div class="t">Event Check-in Kiosk</div><div class="s">Draft · not submitted</div></td><td>—</td><td><span class="chip s-neu"><span class="dot"></span>Draft</span></td><td class="small muted">Autosaved<br><span class="faint">Nov 27</span></td><td><a class="link" href="#c2">Continue <svg class="i sm"><use href="#i-chev"/></svg></a></td></tr>
+              <tr><td><div class="t">Orientation Shuttle Tracker</div><div class="s">REF P-2025-112 · Student Affairs</div></td><td>v1</td><td><span class="chip s-bad"><span class="dot"></span>Not approved</span></td><td class="small muted">Out of scope for a 2-term build<br><span class="faint">Oct 3</span></td><td><a class="link" href="#c4">Open <svg class="i sm"><use href="#i-chev"/></svg></a></td></tr>
+            </table>
+          </div>
+          <div class="col g20">
+            <div class="card rule"><div class="hd"><div><h3>Lab Equipment Checkout</h3><p>Where it is right now</p></div></div>
+              <div class="bd"><div class="tl">
+                <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt">Submitted</div><div class="ds">Nov 20 · v1</div></div>
+                <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt">Instructor review</div><div class="ds">Nov 23 · Dr. Patel</div></div>
+                <div class="it cur"><span class="nd"></span><div class="tt">Needs more info</div><div class="ds">2 questions waiting on you</div></div>
+                <div class="it"><span class="nd"></span><div class="tt">Decision</div><div class="ds">After you resubmit</div></div>
+                <div class="it"><span class="nd"></span><div class="tt">Project queue</div><div class="ds">If approved</div></div>
+              </div><a class="btn sec" href="#c4" style="width:100%;justify-content:center">View proposal</a></div>
+            </div>
+            <div class="card"><div class="hd"><div><h3>Latest comments</h3></div><a class="link" href="#s1">All <svg class="i sm"><use href="#i-ext"/></svg></a></div>
+              <div class="bd col g16">
+                <div class="cm"><span class="avatar sm av1">MP</span><div><div class="small"><b>Dr. Maya Patel</b> <span class="faint">· Nov 28</span></div><div class="small muted">Which labs are included in the pilot? And who keeps the equipment list current?</div></div></div>
+                <div class="cm"><span class="avatar sm av5">RK</span><div><div class="small"><b>Prof. R. Kim</b> <span class="faint">· Nov 25</span></div><div class="small muted">Picked up Campus Resource Finder for review.</div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C2 · SUBMIT PROPOSAL ================= -->
+<section class="screen" id="c2" data-title="C2 · Submit proposal (guided form)">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv on" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd">
+          <div><div class="crumb">Workspace <span>/</span> <b>Submit proposal</b></div><h1>Submit a capstone project proposal</h1><p>Turn a campus challenge into a hands-on project for Temple IS&amp;T students.</p></div>
+          <div class="row small faint"><svg class="i sm"><use href="#i-check"/></svg> Draft saved 2 min ago</div>
+        </div>
+        <div class="card" style="padding:20px 28px"><div class="stepper">
+          <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Contact</div><div class="ln done"></div>
+          <div class="st on"><span class="n">2</span>Project details</div><div class="ln"></div>
+          <div class="st"><span class="n">3</span>Scope &amp; outcome</div><div class="ln"></div>
+          <div class="st"><span class="n">4</span>Files &amp; team</div><div class="ln"></div>
+          <div class="st"><span class="n">5</span>Review &amp; submit</div>
+        </div></div>
+        <div class="grid g-main2 mt20">
+          <div class="card">
+            <div class="hd" style="border-bottom:1px solid var(--line);padding-bottom:18px"><div><div class="eyebrow">Step 2 of 5</div><h3 style="margin-top:4px">Project details</h3></div><span class="small faint">* required</span></div>
+            <div class="bd col g20" style="padding-top:24px">
+              <div class="field"><label>Project title *</label><div class="inp">Campus Resource Finder</div><span class="help">Short and specific — this becomes the project name if approved.</span></div>
+              <div class="field"><label>Problem or need *</label><div class="inp ta">Students navigate multiple websites to find academic support, wellness services and engagement programs, so support is hard to discover — especially for first-years.</div></div>
+              <div class="grid g2" style="gap:20px">
+                <div class="field"><label>Who is affected? *</label><div class="inp ta" style="min-height:72px">Undergraduates (≈27k), advisors and front-desk staff who answer "where do I go?" questions.</div></div>
+                <div class="field"><label>Project goals *</label><div class="inp ta focus" style="min-height:72px">Centralize resources, add search and filters, and make content easy for staff to update.|</div></div>
+              </div>
+              <div class="field"><label>Project description *</label><div class="inp ta">A searchable campus resource directory that helps students find academic support, wellness services and student engagement programs in one place.</div><span class="help" style="text-align:right">212 / 1,500</span></div>
+              <div class="field"><label>Preferred start term <i>Optional</i></label><div class="row g8"><span class="filter on">Spring 2027</span><span class="filter">Fall 2027</span><span class="filter">No preference</span></div></div>
+            </div>
+            <div class="row between" style="padding:18px 24px;border-top:1px solid var(--line);background:var(--surface-2);border-radius:0 0 var(--r-lg) var(--r-lg)"><a class="btn ghost"><svg class="i sm"><use href="#i-back"/></svg>Back</a><div class="row"><a class="btn sec">Save draft</a><a class="btn pri" href="#c2b">Continue <svg class="i sm"><use href="#i-arrow"/></svg></a></div></div>
+          </div>
+          <div class="col g20">
+            <div class="card rule"><div class="hd"><div><h3>A strong proposal includes</h3></div></div><div class="bd col g16">
+              <div class="row" style="align-items:flex-start"><span class="chip s-pri">01</span><div><b class="small">A clear campus need</b><div class="tiny faint">Who is affected and why it matters</div></div></div>
+              <div class="row" style="align-items:flex-start"><span class="chip s-pri">02</span><div><b class="small">Achievable goals</b><div class="tiny faint">A scope a team can deliver in 2 semesters</div></div></div>
+              <div class="row" style="align-items:flex-start"><span class="chip s-pri">03</span><div><b class="small">A defined outcome</b><div class="tiny faint">What "done" looks like for you</div></div></div>
+            </div></div>
+            <div class="card" style="background:var(--surface-2)"><div class="hd"><div><h3>Example</h3><p>From an approved proposal</p></div></div><div class="bd small muted">"Pantry staff count stock by hand twice a week. We want a simple tool that logs donations and warns us before shelves run out."</div></div>
+            <div class="banner info small"><span class="ic"><svg class="i sm"><use href="#i-info"/></svg></span><div>Your answers are saved as you type. If submitting fails, nothing is lost.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C2b · REVIEW & SUBMIT ================= -->
+<section class="screen" id="c2b" data-title="C2b · Review and submit">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv on" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd">
+          <div><div class="crumb">Workspace <span>/</span> Submit proposal <span>/</span> <b>Review</b></div><h1>Review &amp; submit</h1><p>Check everything once more. You can still edit any section.</p></div>
+          <div class="row small faint"><svg class="i sm"><use href="#i-check"/></svg> Draft saved 1 min ago</div>
+        </div>
+        <div class="card" style="padding:20px 28px"><div class="stepper">
+          <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Contact</div><div class="ln done"></div>
+          <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Project details</div><div class="ln done"></div>
+          <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Scope &amp; outcome</div><div class="ln done"></div>
+          <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Files &amp; team</div><div class="ln done"></div>
+          <div class="st on"><span class="n">5</span>Review &amp; submit</div>
+        </div></div>
+        <div class="grid g-main2 mt20">
+          <div class="col g16"><div class="card"><div class="hd" style="padding-bottom:6px"><div><h3>1 · Contact</h3></div><a class="link" href="#c2"><svg class="i sm"><use href="#i-edit"/></svg>Edit</a></div><div class="bd" style="padding-top:6px"><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Name</span><span class="small">Jordan Lee</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Temple email</span><span class="small">jordan.lee@temple.edu</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Department</span><span class="small">Student Affairs</span></div></div></div><div class="card"><div class="hd" style="padding-bottom:6px"><div><h3>2 · Project details</h3></div><a class="link" href="#c2"><svg class="i sm"><use href="#i-edit"/></svg>Edit</a></div><div class="bd" style="padding-top:6px"><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Title</span><span class="small">Campus Resource Finder</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Problem</span><span class="small">Students navigate multiple websites to find academic support, wellness services and engagement programs.</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Who is affected</span><span class="small">Undergraduates (≈27k), advisors and front-desk staff</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Goals</span><span class="small">Centralize resources, add search and filters, easy staff updates</span></div></div></div><div class="card"><div class="hd" style="padding-bottom:6px"><div><h3>3 · Scope &amp; outcome</h3></div><a class="link" href="#c2"><svg class="i sm"><use href="#i-edit"/></svg>Edit</a></div><div class="bd" style="padding-top:6px"><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Expected outcome</span><span class="small">Accessible web app + staff content-management guide</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Preferred term</span><span class="small">Spring 2027</span></div></div></div><div class="card"><div class="hd" style="padding-bottom:6px"><div><h3>4 · Files &amp; team</h3></div><a class="link" href="#c2"><svg class="i sm"><use href="#i-edit"/></svg>Edit</a></div><div class="bd" style="padding-top:6px">
+              <div class="li"><span class="ficon f-doc">DOC</span><div class="grow small"><b>Project_Brief.docx</b><div class="tiny faint">220 KB</div></div><span class="chip s-ok">Ready</span></div>
+              <div class="li"><span class="ficon f-xls">XLS</span><div class="grow small"><b>Resource_List_2026.xlsx</b><div class="tiny faint">14.6 MB · limit 15 MB</div></div><span class="chip s-warn">Large file</span></div>
+              <div class="li"><span class="avatar sm av5">KM</span><div class="grow small"><b>Kim Morales</b><div class="tiny faint">Team member · Advising Center</div></div></div>
+            </div></div>
+          </div>
+          <div class="col g16">
+            <div class="card rule"><div class="hd"><div><h3>Before you submit</h3></div></div><div class="bd col g12 small">
+              <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>All required fields complete</div>
+              <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Files are under 15 MB</div>
+              <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Preferred term selected</div>
+              <div class="divider"></div>
+              <label class="row" style="align-items:flex-start"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><span>I confirm these details are ready for instructor review.</span></label>
+              <a class="btn pri lg mt8" href="#c3" style="justify-content:center">Submit proposal <svg class="i sm"><use href="#i-send"/></svg></a>
+              <a class="btn ghost" style="justify-content:center">Save draft &amp; exit</a>
+            </div></div>
+            <div class="banner info small"><span class="ic"><svg class="i sm"><use href="#i-clock"/></svg></span><div>Instructors usually reply within <b>1 week</b>.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C3 · SUBMISSION FAILED ================= -->
+<section class="screen" id="c3" data-title="C3 · Submission failed (error state)">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv on" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd">
+          <div><div class="crumb">Workspace <span>/</span> Submit proposal <span>/</span> <b>Review</b></div><h1>Review &amp; submit</h1><p>Check everything once more. You can still edit any section.</p></div>
+          <div class="row small faint"><svg class="i sm"><use href="#i-check"/></svg> Draft saved 1 min ago</div>
+        </div>
+        <div class="card" style="padding:20px 28px"><div class="stepper">
+          <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Contact</div><div class="ln done"></div>
+          <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Project details</div><div class="ln done"></div>
+          <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Scope &amp; outcome</div><div class="ln done"></div>
+          <div class="st done"><span class="n"><svg class="i "><use href="#i-check"/></svg></span>Files &amp; team</div><div class="ln done"></div>
+          <div class="st on"><span class="n">5</span>Review &amp; submit</div>
+        </div></div>
+        <div class="grid g-main2 mt20">
+          <div class="col g16"><div class="card"><div class="hd" style="padding-bottom:6px"><div><h3>1 · Contact</h3></div><a class="link" href="#c2"><svg class="i sm"><use href="#i-edit"/></svg>Edit</a></div><div class="bd" style="padding-top:6px"><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Name</span><span class="small">Jordan Lee</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Temple email</span><span class="small">jordan.lee@temple.edu</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Department</span><span class="small">Student Affairs</span></div></div></div><div class="card"><div class="hd" style="padding-bottom:6px"><div><h3>2 · Project details</h3></div><a class="link" href="#c2"><svg class="i sm"><use href="#i-edit"/></svg>Edit</a></div><div class="bd" style="padding-top:6px"><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Title</span><span class="small">Campus Resource Finder</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Problem</span><span class="small">Students navigate multiple websites to find academic support, wellness services and engagement programs.</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Who is affected</span><span class="small">Undergraduates (≈27k), advisors and front-desk staff</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Goals</span><span class="small">Centralize resources, add search and filters, easy staff updates</span></div></div></div><div class="card"><div class="hd" style="padding-bottom:6px"><div><h3>3 · Scope &amp; outcome</h3></div><a class="link" href="#c2"><svg class="i sm"><use href="#i-edit"/></svg>Edit</a></div><div class="bd" style="padding-top:6px"><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Expected outcome</span><span class="small">Accessible web app + staff content-management guide</span></div><div class="row" style="align-items:flex-start;padding:8px 0"><span class="small faint" style="width:160px;flex:none">Preferred term</span><span class="small">Spring 2027</span></div></div></div><div class="card"><div class="hd" style="padding-bottom:6px"><div><h3>4 · Files &amp; team</h3></div><a class="link" href="#c2"><svg class="i sm"><use href="#i-edit"/></svg>Edit</a></div><div class="bd" style="padding-top:6px">
+              <div class="li"><span class="ficon f-doc">DOC</span><div class="grow small"><b>Project_Brief.docx</b><div class="tiny faint">220 KB</div></div><span class="chip s-ok">Ready</span></div>
+              <div class="li"><span class="ficon f-xls">XLS</span><div class="grow small"><b>Resource_List_2026.xlsx</b><div class="tiny faint">14.6 MB · limit 15 MB</div></div><span class="chip s-warn">Large file</span></div>
+              <div class="li"><span class="avatar sm av5">KM</span><div class="grow small"><b>Kim Morales</b><div class="tiny faint">Team member · Advising Center</div></div></div>
+            </div></div>
+          </div>
+          <div class="col g16">
+            <div class="card rule"><div class="hd"><div><h3>Before you submit</h3></div></div><div class="bd col g12 small">
+              <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>All required fields complete</div>
+              <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Files are under 15 MB</div>
+              <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Preferred term selected</div>
+              <div class="divider"></div>
+              <label class="row" style="align-items:flex-start"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><span>I confirm these details are ready for instructor review.</span></label>
+              <a class="btn pri lg mt8" href="#c3" style="justify-content:center">Submit proposal <svg class="i sm"><use href="#i-send"/></svg></a>
+              <a class="btn ghost" style="justify-content:center">Save draft &amp; exit</a>
+            </div></div>
+            <div class="banner info small"><span class="ic"><svg class="i sm"><use href="#i-clock"/></svg></span><div>Instructors usually reply within <b>1 week</b>.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scrim">
+    <div class="modal" style="width:680px">
+      <div style="padding:30px 36px 6px">
+        <div class="row" style="align-items:flex-start;gap:16px"><span class="ficon" style="width:48px;height:48px;border-radius:14px;background:var(--bad-bg);color:var(--bad)"><svg class="i lg"><use href="#i-alert"/></svg></span>
+          <div><h2 class="disp" style="font-size:24px">We couldn't submit your proposal</h2><p class="muted mt4">The connection dropped while a file was uploading. Your proposal is saved as a draft — nothing was lost.</p></div></div>
+        <div class="grid g2 mt20" style="gap:14px">
+          <div class="card" style="box-shadow:none;background:var(--surface-2)"><div class="bd" style="padding:14px 16px">
+            <div class="eyebrow">What was saved</div>
+            <div class="row small mt8"><span style="color:var(--ok)"><svg class="i sm"><use href="#i-check"/></svg></span>All answers (draft, 10:42 AM)</div>
+            <div class="row small mt4"><span style="color:var(--ok)"><svg class="i sm"><use href="#i-check"/></svg></span>Project_Brief.docx</div>
+            <div class="row small mt4"><span style="color:var(--bad)"><svg class="i sm"><use href="#i-x"/></svg></span>Resource_List_2026.xlsx</div>
+          </div></div>
+          <div class="card" style="box-shadow:none;background:var(--surface-2)"><div class="bd" style="padding:14px 16px">
+            <div class="eyebrow">Details</div>
+            <div class="row between small mt8"><span class="faint">Stage</span><b>File upload</b></div>
+            <div class="row between small mt4"><span class="faint">Error</span><span>Connection timed out</span></div>
+            <div class="row between small mt4"><span class="faint">Reference</span><span class="kbd">SUB-20261130-0042</span></div>
+          </div></div>
+        </div>
+        <div class="eyebrow mt20">Choose how to continue</div>
+        <div class="col g8 mt8">
+          <a class="row card" href="#c3b" style="padding:12px 14px;box-shadow:0 0 0 3px var(--primary-soft);border-color:var(--primary)"><span style="color:var(--primary)"><svg class="i "><use href="#i-refresh"/></svg></span><div class="grow small"><b>Try again</b><div class="tiny faint">Recommended — most uploads succeed on the second try</div></div><svg class="i sm"><use href="#i-chev"/></svg></a>
+          <a class="row card" href="#c3b" style="padding:12px 14px;box-shadow:none"><span class="faint"><svg class="i "><use href="#i-upload"/></svg></span><div class="grow small"><b>Submit without the spreadsheet</b><div class="tiny faint">Attach it later from your proposal page</div></div><svg class="i sm"><use href="#i-chev"/></svg></a>
+          <a class="row card" href="#c1" style="padding:12px 14px;box-shadow:none"><span class="faint"><svg class="i "><use href="#i-clock"/></svg></span><div class="grow small"><b>Save and finish later</b><div class="tiny faint">Your draft stays in My proposals</div></div><svg class="i sm"><use href="#i-chev"/></svg></a>
+        </div>
+        <p class="tiny faint mt16">This attempt was logged, so the capstone team can help if it keeps failing.</p>
+      </div>
+      <div style="height:20px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C3b · SUBMITTED ================= -->
+<section class="screen" id="c3b" data-title="C3b · Proposal submitted (success)">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv on" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="card" style="text-align:center;max-width:820px;margin:20px auto 0"><div class="bd" style="padding:44px 56px">
+          <span class="ficon" style="width:72px;height:72px;border-radius:50%;background:var(--ok-bg);color:var(--ok);margin:0 auto"><svg class="i xl"><use href="#i-check"/></svg></span>
+          <h1 class="disp" style="font-size:34px;margin-top:18px">Proposal submitted</h1>
+          <p class="muted mt8">Campus Resource Finder is now with the capstone instructors. We emailed a copy to <b>jordan.lee@temple.edu</b>.</p>
+          <div class="row g8 mt16" style="justify-content:center"><span class="tag">Reference P-2026-034</span><span class="tag">Nov 30, 2026 · 10:44 AM</span><span class="tag">Version 1</span></div>
+          <div class="grid g4 mt32" style="text-align:left;gap:12px">
+            <div class="card" style="padding:16px;border-top:3px solid var(--ok)"><span class="chip s-ok">Done</span><b class="small" style="display:block;margin-top:8px">Submitted</b><p class="tiny muted mt4">Today</p></div>
+            <div class="card" style="padding:16px;border-top:3px solid var(--primary)"><span class="chip s-pri">Next</span><b class="small" style="display:block;margin-top:8px">Instructor review</b><p class="tiny muted mt4">About 1 week</p></div>
+            <div class="card" style="padding:16px"><span class="chip s-neu">Later</span><b class="small" style="display:block;margin-top:8px">Decision</b><p class="tiny muted mt4">Approve, or ask for more info</p></div>
+            <div class="card" style="padding:16px"><span class="chip s-neu">Later</span><b class="small" style="display:block;margin-top:8px">Project queue</b><p class="tiny muted mt4">Waits for an open team</p></div>
+          </div>
+          <div class="row mt32" style="justify-content:center;gap:12px"><a class="btn sec lg" href="#c2">Submit another idea</a><a class="btn pri lg" href="#c1">Track my proposal <svg class="i sm"><use href="#i-arrow"/></svg></a></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C4 · PROPOSAL DETAIL (client) ================= -->
+<section class="screen" id="c4" data-title="C4 · Proposal detail — needs more info">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv on" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd">
+          <div><a class="crumb" href="#c1"><svg class="i sm"><use href="#i-back"/></svg> My proposals <span>/</span> <b>P-2026-031</b></a><h1>Lab Equipment Checkout</h1>
+            <div class="row mt8 g8"><span class="chip s-warn"><span class="dot"></span>Needs more info</span><span class="tag">Version 2</span><span class="tag">College of Engineering</span><span class="small faint">Submitted Nov 20</span></div></div>
+          <div class="row"><a class="btn sec" href="#s1"><svg class="i sm"><use href="#i-chat"/></svg>All comments (5)</a><a class="btn pri" href="#c5"><svg class="i sm"><use href="#i-edit"/></svg>Revise &amp; resubmit</a></div>
+        </div>
+        <div class="row g8" style="border-bottom:1px solid var(--line)">
+          <a class="btn ghost" style="border-radius:0;box-shadow:inset 0 -2px 0 var(--primary)">Overview</a><a class="btn ghost" style="color:var(--ink-2)">Revisions (2)</a><a class="btn ghost" style="color:var(--ink-2)">Documents (2)</a><a class="btn ghost" style="color:var(--ink-2)" href="#s1">Comments (5)</a>
+        </div>
+        <div class="grid g-main mt24">
+          <div class="col g20">
+            <div class="card" style="border:1.5px solid #F5DE9B;background:#FFFBEB"><div class="bd" style="padding-top:22px">
+              <div class="row"><span class="avatar av1">MP</span><div class="grow"><b>Dr. Maya Patel asked for more details</b><div class="small faint">Nov 28 · reply by Dec 5 to keep your place in review</div></div><span class="chip s-warn">2 open items</span></div>
+              <div class="col g12 mt16">
+                <div class="row card" style="padding:12px 14px;box-shadow:none"><span class="check"></span><div class="grow small"><b>Which labs are included in the pilot?</b><div class="faint">Add to "Scope" — a list of building/room numbers is fine</div></div><a class="btn sm sec" href="#c5">Answer</a></div>
+                <div class="row card" style="padding:12px 14px;box-shadow:none"><span class="check"></span><div class="grow small"><b>Who maintains the equipment list after launch?</b><div class="faint">Name a staff owner so the team can plan the admin screens</div></div><a class="btn sm sec" href="#c5">Answer</a></div>
+              </div>
+            </div></div>
+            <div class="card"><div class="hd"><div><h3>Proposal</h3><p>Version 2 · what reviewers see</p></div><span class="link"><svg class="i sm"><use href="#i-eye"/></svg>Compare v1 ↔ v2</span></div>
+              <div class="bd col g16">
+                <div><div class="eyebrow">Problem</div><p class="mt4">Students reserve shared lab equipment by email and paper sign-out sheets. Items go missing and nobody knows what's available.</p></div>
+                <div class="divider"></div>
+                <div><div class="eyebrow">Goals</div><p class="mt4">Online catalog with availability, reservation and check-out/return, plus overdue reminders.</p></div>
+                <div class="divider"></div>
+                <div><div class="eyebrow">Expected outcome</div><p class="mt4">A web app used by 3 engineering labs in the pilot, with a staff admin guide.</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="col g20">
+            <div class="card"><div class="hd"><div><h3>Status history</h3></div></div><div class="bd"><div class="tl">
+              <div class="it cur"><span class="nd"></span><div class="tt">Needs more info</div><div class="ds">Nov 28 · Dr. Patel</div></div>
+              <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt">Under review</div><div class="ds">Nov 23</div></div>
+              <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt">Resubmitted · v2</div><div class="ds">Nov 22 · "Narrowed to 3 labs"</div></div>
+              <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt">Submitted · v1</div><div class="ds">Nov 20</div></div>
+            </div></div></div>
+            <div class="card"><div class="hd"><div><h3>Documents</h3></div><span class="link"><svg class="i sm"><use href="#i-plus"/></svg>Add</span></div><div class="bd">
+              <div class="li"><span class="ficon f-xls">XLS</span><div class="grow"><b class="small">Equipment_Inventory.xlsx</b><div class="tiny faint">Supporting file · 240 KB</div></div></div>
+              <div class="li"><span class="ficon f-pdf">PDF</span><div class="grow"><b class="small">Lab_Policy_2026.pdf</b><div class="tiny faint">Supporting file · 1.1 MB</div></div></div>
+            </div></div>
+            <a class="card row" href="#s1" style="padding:18px 20px;background:var(--primary-soft);border-color:transparent"><span style="color:var(--primary)"><svg class="i "><use href="#i-chat"/></svg></span><div class="grow"><b>5 comments on this proposal</b><div class="small muted">Open the full conversation in its own window</div></div><svg class="i sm"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C5 · REVISE ================= -->
+<section class="screen" id="c5" data-title="C5 · Revise and resubmit (v3)">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv on" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd">
+          <div><a class="crumb" href="#c4"><svg class="i sm"><use href="#i-back"/></svg> Lab Equipment Checkout <span>/</span> <b>Revise</b></a><h1>Revise &amp; resubmit</h1><p>Answer Dr. Patel's questions, then send version 3.</p></div>
+          <div class="row"><span class="tag">v2 → v3 draft</span><span class="small faint"><svg class="i sm"><use href="#i-check"/></svg> Saved</span></div>
+        </div>
+        <div class="grid g-main2">
+          <div class="col g20">
+            <div class="card" style="border:1.5px solid #F5DE9B"><div class="hd"><div><h3>Answer the instructor's questions</h3><p>1 of 2 answered · required to resubmit</p></div><div class="bar" style="width:140px;margin-top:8px"><span style="width:50%"></span></div></div>
+              <div class="bd col g20">
+                <div><div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><b class="small">Which labs are included in the pilot?</b></div>
+                  <div class="inp ta mt8">Three labs: Engineering 201 (electronics), Engineering 305 (fabrication) and SERC 112 (robotics).</div></div>
+                <div><div class="row"><span class="check"></span><b class="small">Who maintains the equipment list after launch?</b></div>
+                  <div class="inp ta focus mt8" style="min-height:70px">The lab coordinator, Sam Rivera, will update the list each semester|</div><span class="help">Name a person or role so the team can plan the admin screens.</span></div>
+              </div></div>
+            <div class="card"><div class="hd"><div><h3>Other details</h3><p>Optional — change anything else while you're here</p></div></div><div class="bd">
+              <div class="li"><div class="grow small"><b>Problem</b><div class="faint">Students reserve shared lab equipment by email and paper sheets…</div></div><span class="link"><svg class="i sm"><use href="#i-edit"/></svg>Edit</span></div>
+              <div class="li"><div class="grow small"><b>Goals</b><div class="faint">Online catalog, reservations, check-out/return, reminders</div></div><span class="link"><svg class="i sm"><use href="#i-edit"/></svg>Edit</span></div>
+              <div class="li"><div class="grow small"><b>Expected outcome</b><div class="faint">Web app for 3 labs + staff admin guide</div></div><span class="link"><svg class="i sm"><use href="#i-edit"/></svg>Edit</span></div>
+            </div></div>
+            <div class="field"><label>What changed in this version? *</label><div class="inp ta" style="min-height:64px">Listed the three pilot labs and named the lab coordinator as the long-term owner.</div><span class="help">Shown to the instructor and saved in the version history.</span></div>
+            <div class="row between"><a class="btn ghost" href="#c4">Cancel</a><div class="row"><a class="btn sec">Save draft</a><a class="btn pri lg" href="#c6">Resubmit version 3 <svg class="i sm"><use href="#i-send"/></svg></a></div></div>
+          </div>
+          <div class="col g16">
+            <div class="card rule"><div class="hd"><div><h3>Dr. Patel's note</h3></div></div><div class="bd small">
+              <div class="row"><span class="avatar sm av1">MP</span><div><b>Dr. Maya Patel</b><div class="tiny faint">Nov 28</div></div></div>
+              <p class="mt12">"Please clarify which labs are included in the pilot, and who will keep the equipment list current after launch."</p>
+              <a class="link mt12" href="#s1">Open conversation <svg class="i sm"><use href="#i-ext"/></svg></a></div></div>
+            <div class="card"><div class="hd"><div><h3>Versions</h3></div></div><div class="bd"><div class="tl">
+              <div class="it cur p"><span class="nd"></span><div class="tt">v3 · draft</div><div class="ds">Answers to 2 questions</div></div>
+              <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt">v2 · Nov 22</div><div class="ds">Narrowed to 3 labs</div></div>
+              <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt">v1 · Nov 20</div><div class="ds">First submission</div></div>
+            </div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C6 · REVISION SENT ================= -->
+<section class="screen" id="c6" data-title="C6 · Revision sent (confirmation)">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv on" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="card" style="text-align:center;max-width:820px;margin:20px auto 0"><div class="bd" style="padding:44px 56px">
+          <span class="ficon" style="width:72px;height:72px;border-radius:50%;background:var(--ok-bg);color:var(--ok);margin:0 auto"><svg class="i xl"><use href="#i-send"/></svg></span>
+          <h1 class="disp" style="font-size:34px;margin-top:18px">Version 3 sent to Dr. Patel</h1>
+          <p class="muted mt8">Your answers were added to the conversation, and the "needs more info" flag was cleared.</p>
+          <div class="row g8 mt16" style="justify-content:center"><span class="chip s-info"><span class="dot"></span>Under review</span><span class="tag">Lab Equipment Checkout · v3</span><span class="tag">Nov 30, 2026</span></div>
+          <div class="card mt24" style="text-align:left;box-shadow:none;background:var(--surface-2)"><div class="bd" style="padding:18px 22px">
+            <div class="eyebrow">What you changed</div><p class="small mt8">Listed the three pilot labs and named the lab coordinator as the long-term owner.</p>
+          </div></div>
+          <div class="row mt32" style="justify-content:center;gap:12px"><a class="btn sec lg" href="#s1"><svg class="i sm"><use href="#i-chat"/></svg>Open conversation</a><a class="btn sec lg" href="#c4">View proposal</a><a class="btn pri lg" href="#c1">Back to home <svg class="i sm"><use href="#i-arrow"/></svg></a></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S1 · COMMENTS WINDOW ================= -->
+<!-- ================= S0 · CONVERSATIONS INBOX ================= -->
+<section class="screen" id="s0" data-title="S0 · Conversations inbox">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Workspace</div><a class="nv" href="#c1"><svg class="i "><use href="#i-home"/></svg>Home</a><a class="nv" href="#c2"><svg class="i "><use href="#i-edit"/></svg>Submit proposal</a><a class="nv" href="#c4"><svg class="i "><use href="#i-inbox"/></svg>My proposals<span class="cnt">1</span></a><a class="nv on" href="#s0"><svg class="i "><use href="#i-chat"/></svg>Conversations<span class="cnt">2</span></a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><a class="nv" href="#a3"><svg class="i "><use href="#i-info"/></svg>Proposal guide</a><div class="foot"><span class="avatar av2">JL</span><div><div class="nm">Jordan Lee</div><div class="rl">Client · Student Affairs</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd"><div><div class="crumb">Workspace <span>/</span> <b>Conversations</b></div><h1>Conversations</h1><p>Every comment thread on your proposals and projects, in one place.</p></div></div>
+        <div class="card" style="display:grid;grid-template-columns:400px 1fr;overflow:hidden">
+          <div style="border-right:1px solid var(--line)">
+            <div class="row g8" style="padding:14px 18px;border-bottom:1px solid var(--line)"><span class="filter on">All</span><span class="filter">Unread · 2</span><span class="filter">Needs my reply · 1</span></div><a class="col" href="#s1" style="padding:14px 18px;border-bottom:1px solid var(--line);background:var(--primary-soft);border-left:3px solid var(--primary)"><div class="row between"><b class="small">Lab Equipment Checkout</b><span class="tiny faint">Nov 28</span></div><div class="row between mt4"><span class="tiny faint">Proposal · v2</span><span style="background:var(--primary);color:#fff;min-width:20px;height:20px;border-radius:99px;display:grid;place-items:center;font-size:11px;font-weight:700">1</span></div><div class="small muted mt4" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Dr. Patel: Please clarify which labs are included…</div><div class="mt8"><span class="chip s-warn">Needs your reply</span></div></a><a class="col" href="#s1" style="padding:14px 18px;border-bottom:1px solid var(--line);border-left:3px solid transparent"><div class="row between"><b class="small">Campus Resource Finder</b><span class="tiny faint">Nov 25</span></div><div class="row between mt4"><span class="tiny faint">Proposal · v1</span><span style="background:var(--primary);color:#fff;min-width:20px;height:20px;border-radius:99px;display:grid;place-items:center;font-size:11px;font-weight:700">1</span></div><div class="small muted mt4" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Prof. Kim: Picked this up for review.</div><div class="mt8"><span class="chip s-info">Under review</span></div></a><a class="col" href="#s1" style="padding:14px 18px;border-bottom:1px solid var(--line);border-left:3px solid transparent"><div class="row between"><b class="small">Advising Appointment Hub</b><span class="tiny faint">Nov 12</span></div><div class="row between mt4"><span class="tiny faint">Approved · Queued #2</span></div><div class="small muted mt4" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">You: Thanks — happy to meet the team in January.</div><div class="mt8"><span class="chip s-ok">Approved</span></div></a><a class="col" href="#s1" style="padding:14px 18px;border-bottom:1px solid var(--line);border-left:3px solid transparent"><div class="row between"><b class="small">Orientation Shuttle Tracker</b><span class="tiny faint">Oct 3</span></div><div class="row between mt4"><span class="tiny faint">Not approved</span></div><div class="small muted mt4" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Dr. Patel: The scope is too large for two terms…</div><div class="mt8"><span class="chip s-neu">Closed</span></div></a>
+          </div>
+          <div style="padding:22px 26px;background:var(--bg)">
+            <div class="row between"><div><b class="disp" style="font-size:20px">Lab Equipment Checkout</b><div class="tiny faint">3 people · 5 comments · last activity Nov 28</div></div><a class="btn sec sm" href="#s1"><svg class="i sm"><use href="#i-ext"/></svg>Open full conversation</a></div>
+            <div class="col g12 mt20">
+              <div class="cm mine"><span class="avatar sm av2">JL</span><div class="bub"><div class="who"><b>Jordan Lee</b><span class="faint small">Nov 22</span></div><div class="txt">Narrowed it to three labs and updated the goals.</div></div></div>
+              <div class="cm"><span class="avatar sm av1">MP</span><div class="bub" style="border-color:#F5DE9B;background:#FFFBEB"><div class="who"><b>Dr. Maya Patel</b><span class="chip s-warn" style="height:20px">Requested info</span><span class="faint small">Nov 28</span></div><div class="txt">Please clarify which labs are included in the pilot, and who will keep the equipment list current after launch.</div>
+                <div class="row g8 mt12"><a class="btn sm pri" href="#c5">Answer in a revision <svg class="i sm"><use href="#i-arrow"/></svg></a><a class="btn sm sec">Reply here</a></div></div></div>
+            </div>
+            <div class="card mt20" style="padding:12px 16px"><div class="small faint">Quick reply…</div><div class="row mt16"><span class="faint"><svg class="i "><use href="#i-clip"/></svg></span><span class="grow"></span><a class="btn pri sm"><svg class="i sm"><use href="#i-send"/></svg>Send</a></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s1" data-title="S1 · All comments (separate window)">
+  <div style="height:56px;background:#E4E7EE;display:flex;align-items:center;gap:8px;padding:0 18px;border-bottom:1px solid #D3D8E2">
+    <i style="width:12px;height:12px;border-radius:50%;background:#FF5F57"></i><i style="width:12px;height:12px;border-radius:50%;background:#FEBC2E"></i><i style="width:12px;height:12px;border-radius:50%;background:#28C840"></i>
+    <div style="margin-left:24px;height:34px;flex:0 0 520px;background:#fff;border-radius:8px;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:13px;color:#5A6275"><svg class="i sm"><use href="#i-lock"/></svg>cognis.temple.edu/projects/P-2026-031/comments</div>
+  </div>
+  <header class="topbar" style="height:76px">
+    <div><div class="crumb">Conversation <span>·</span> opened from proposal</div><div class="row g8"><b class="disp" style="font-size:22px">Lab Equipment Checkout</b><span class="chip s-warn"><span class="dot"></span>Needs more info</span></div></div>
+    <div class="grow"></div><div class="search" style="width:280px"><svg class="i sm"><use href="#i-search"/></svg>Search this conversation</div><a class="btn sec" href="#s0"><svg class="i sm"><use href="#i-x"/></svg>Close window</a>
+  </header>
+  <div style="display:grid;grid-template-columns:260px 1fr 320px;min-height:880px">
+    <aside style="border-right:1px solid var(--line);padding:24px 18px;background:var(--surface)">
+      <div class="eyebrow" style="padding:0 10px">Show</div>
+      <div class="col mt8">
+        <a class="side-f row between" style="padding:10px;border-radius:var(--r-sm);background:var(--primary-soft);color:var(--primary);font-weight:600">All activity<span class="chip s-pri">9</span></a>
+        <a class="row between" style="padding:10px">Comments only<span class="faint small">5</span></a>
+        <a class="row between" style="padding:10px">Proposal stage<span class="faint small">5</span></a>
+        <a class="row between" style="padding:10px;color:var(--ink-3)">Project stage<span class="small">0</span></a>
+        <a class="row between" style="padding:10px">With attachments<span class="faint small">2</span></a>
+        <a class="row between" style="padding:10px">Status changes<span class="faint small">4</span></a>
+      </div>
+      <div class="divider mt16"></div>
+      <div class="eyebrow mt16" style="padding:0 10px">People here</div>
+      <div class="col g12 mt12 small" style="padding:0 10px">
+        <div class="row"><span class="avatar sm av1">MP</span><div><b>Dr. Maya Patel</b><div class="tiny faint">Instructor</div></div></div>
+        <div class="row"><span class="avatar sm av2">JL</span><div><b>Jordan Lee</b><div class="tiny faint">Client · you</div></div></div>
+        <div class="row"><span class="avatar sm av5">RK</span><div><b>Prof. R. Kim</b><div class="tiny faint">Co-reviewer</div></div></div>
+      </div>
+      <div class="banner info tiny mt24" style="padding:10px 12px"><span><svg class="i sm"><use href="#i-lock"/></svg></span><div>Only people on this proposal can see these comments.</div></div>
+    </aside>
+    <div style="padding:28px 40px;display:flex;flex-direction:column;gap:16px;background:var(--bg)">
+      <div class="sys">Nov 20 · Proposal submitted (v1)</div>
+      <div class="cm"><span class="avatar av1">MP</span><div class="bub"><div class="who"><b>Dr. Maya Patel</b><span class="chip s-pri" style="height:20px">Instructor</span><span class="faint small">Nov 21, 3:10 PM</span></div><div class="txt">Thanks Jordan! Six labs feels like a lot for one team. Could we start with a smaller pilot?</div></div></div>
+      <div class="cm mine"><span class="avatar av2">JL</span><div class="bub"><div class="who"><b>Jordan Lee</b><span class="chip s-ok" style="height:20px">Client</span><span class="faint small">Nov 22, 9:02 AM</span></div><div class="txt">Makes sense — I narrowed it to three labs and updated the goals. Attached the inventory sheet.</div><div class="row mt8"><span class="tag"><svg class="i sm"><use href="#i-clip"/></svg>&nbsp;Equipment_Inventory.xlsx</span></div></div></div>
+      <div class="sys">Nov 22 · Resubmitted as v2 · "Narrowed to 3 labs"</div>
+      <div class="cm"><span class="avatar av5">RK</span><div class="bub"><div class="who"><b>Prof. R. Kim</b><span class="chip s-pri" style="height:20px">Co-reviewer</span><span class="faint small">Nov 24, 11:30 AM</span></div><div class="txt">Scope looks right now. One question on long-term ownership — see Maya's note.</div>
+        <div class="cm mt12" style="padding-left:4px;border-left:2px solid var(--line)"><span class="avatar sm av1">MP</span><div style="padding-left:2px"><div class="who"><b>Dr. Maya Patel</b><span class="faint small">replied · Nov 24</span></div><div class="txt">Agreed, I'll ask in the review.</div></div></div></div></div>
+      <div class="sys">Nov 28 · Status → Needs more info</div>
+      <div class="cm"><span class="avatar av1">MP</span><div class="bub" style="border-color:#F5DE9B;background:#FFFBEB"><div class="who"><b>Dr. Maya Patel</b><span class="chip s-warn" style="height:20px">Requested info</span><span class="faint small">Nov 28, 9:20 AM</span></div><div class="txt">Please clarify which labs are included in the pilot, and who will keep the equipment list current after launch.</div><div class="row g8 mt12"><a class="btn sm pri" href="#c5">Answer in a revision <svg class="i sm"><use href="#i-arrow"/></svg></a><span class="btn sm sec"><svg class="i sm"><use href="#i-check"/></svg>Mark resolved</span></div></div></div>
+      <div class="card mt8" style="padding:14px 16px">
+        <div class="small faint">Reply to the conversation… type @ to mention someone</div>
+        <div class="row mt24"><span class="faint"><svg class="i "><use href="#i-clip"/></svg></span><span class="small faint">Visible to: Instructors, Client</span><span class="grow"></span><a class="btn pri sm"><svg class="i sm"><use href="#i-send"/></svg>Send</a></div>
+      </div>
+    </div>
+    <aside style="border-left:1px solid var(--line);padding:24px 22px;background:var(--surface)">
+      <div class="eyebrow">About this proposal</div>
+      <div class="col g12 mt12 small">
+        <div class="row between"><span class="faint">Reference</span><b>P-2026-031</b></div>
+        <div class="row between"><span class="faint">Version</span><b>v2</b></div>
+        <div class="row between"><span class="faint">Client</span><b>Jordan Lee</b></div>
+        <div class="row between"><span class="faint">Department</span><b>Engineering</b></div>
+        <div class="row between"><span class="faint">Preferred term</span><b>Spring 2027</b></div>
+      </div>
+      <div class="divider mt20"></div>
+      <div class="eyebrow mt20">Shared files</div>
+      <div class="mt12">
+        <div class="li"><span class="ficon f-xls">XLS</span><div class="grow small"><b>Equipment_Inventory.xlsx</b><div class="tiny faint">Nov 22 · Jordan</div></div></div>
+        <div class="li"><span class="ficon f-pdf">PDF</span><div class="grow small"><b>Lab_Policy_2026.pdf</b><div class="tiny faint">Nov 20 · Jordan</div></div></div>
+      </div>
+      <a class="btn sec mt20" href="#c4" style="width:100%;justify-content:center">Open proposal</a>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= I1 · INSTRUCTOR DASHBOARD ================= -->
+<section class="screen" id="i1" data-title="I1 · Instructor — Today">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Overview</div><a class="nv on" href="#i1"><svg class="i "><use href="#i-home"/></svg>Today</a><div class="grp">Workflow</div><a class="nv" href="#i2"><svg class="i "><use href="#i-inbox"/></svg>① Proposals<span class="cnt">08</span></a><a class="nv" href="#i3"><svg class="i "><use href="#i-layers"/></svg>② Queue</a><a class="nv" href="#i4"><svg class="i "><use href="#i-activity"/></svg>③ Projects</a><a class="nv" href="#i5"><svg class="i "><use href="#i-star"/></svg>④ Showcase</a><div class="grp">Shared</div><a class="nv" href="#s1"><svg class="i "><use href="#i-chat"/></svg>Conversations</a><a class="nv" href="#st2"><svg class="i "><use href="#i-folder"/></svg>Documents</a><div class="foot"><span class="avatar av1">MP</span><div><div class="nm">Dr. Maya Patel</div><div class="rl">Capstone Instructor</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd"><div><div class="crumb">Capstone <span>/</span> <b>Today</b></div><h1>Good morning, Dr. Patel</h1><p>Here's the one thing to do next, and what's after it.</p></div></div>
+        <div class="grid g-main">
+          <div class="col g20">
+            <div class="card rule" style="padding:26px 28px">
+              <div class="row between"><span class="eyebrow" style="color:var(--primary)">Up next · ① Review proposals</span><span class="chip s-bad">Waiting 10 days</span></div>
+              <div class="row mt16" style="gap:18px;align-items:flex-start">
+                <span class="ficon" style="width:52px;height:52px;border-radius:14px;background:var(--primary-soft);color:var(--primary)"><svg class="i lg"><use href="#i-inbox"/></svg></span>
+                <div class="grow"><b class="disp" style="font-size:26px">Research Volunteer Portal</b><div class="small muted">Office of Research · v1 · 2 files · submitted Nov 20</div>
+                  <p class="small mt8">A sign-up portal that matches student volunteers with faculty research studies.</p></div>
+              </div>
+              <div class="row mt20"><a class="btn pri lg" href="#i2">Start review <svg class="i sm"><use href="#i-arrow"/></svg></a><span class="btn ghost">Skip for now</span></div>
+            </div>
+            <div class="card"><div class="hd"><div><h3>After that</h3><p>Your to-do list, in workflow order</p></div><span class="small faint">4 items</span></div><div class="bd"><div class="li" style="padding:16px 0"><span class="avatar sm" style="background:#0B2C5F">①</span><div class="grow"><b class="small">Review Advising Appointment Hub</b> <span class="chip s-info" style="height:20px">Resubmitted</span><div class="tiny faint">Resubmitted as v3 · 6 days</div></div><a class="btn sm sec" href="#i2">Review <svg class="i sm"><use href="#i-arrow"/></svg></a></div><div class="li" style="padding:16px 0"><span class="avatar sm" style="background:#B8862A">②</span><div class="grow"><b class="small">Fill the last Spring 2027 slot</b> <div class="tiny faint">1 of 4 team slots open · 6 projects waiting</div></div><a class="btn sm sec" href="#i3">Plan queue <svg class="i sm"><use href="#i-arrow"/></svg></a></div><div class="li" style="padding:16px 0"><span class="avatar sm" style="background:#0F7A4A">③</span><div class="grow"><b class="small">Check in on Sustainability Data Dashboard</b> <div class="tiny faint">Data model due in 4 days · Team Kestrel</div></div><a class="btn sm sec" href="#i4">Open project <svg class="i sm"><use href="#i-arrow"/></svg></a></div><div class="li" style="padding:16px 0"><span class="avatar sm" style="background:#7C3AED">④</span><div class="grow"><b class="small">Remind ITS to sign off</b> <div class="tiny faint">IT Service Request Tracker can be published after client sign-off</div></div><a class="btn sm sec" href="#i5">Showcase <svg class="i sm"><use href="#i-arrow"/></svg></a></div></div></div>
+          </div>
+          <div class="col g20">
+            <div class="card"><div class="hd"><div><h3>This term at a glance</h3></div></div><div class="bd col g12 small">
+              <a class="row between" href="#i2"><span>New proposals</span><b>8</b></a>
+              <a class="row between" href="#i2"><span>Waiting on clients (needs info)</span><b>3</b></a>
+              <a class="row between" href="#i3"><span>In the queue</span><b>12</b></a>
+              <a class="row between" href="#i4"><span>Active projects</span><b>6</b></a>
+              <a class="row between" href="#i5"><span>Ready to publish</span><b>1</b></a>
+            </div></div>
+            <div class="card"><div class="hd"><div><h3>Waiting on others</h3><p>No action needed from you</p></div></div><div class="bd">
+              <div class="li"><div class="grow small"><b>Lab Equipment Checkout</b><div class="tiny faint">Client answering your questions · 2 days</div></div><span class="chip s-warn">Needs info</span></div>
+              <div class="li"><div class="grow small"><b>IT Service Request Tracker</b><div class="tiny faint">Client sign-off pending</div></div><span class="chip s-neu">Sign-off</span></div>
+            </div></div>
+            <div class="row small faint" style="padding:0 4px"><svg class="i sm"><use href="#i-alert"/></svg><span>2 failed submission attempts this week · <a class="link" style="font-size:12.5px">View log</a></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= I2 · REVIEW PROPOSAL ================= -->
+<section class="screen" id="i2" data-title="I2 · Review proposal + decision">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Overview</div><a class="nv" href="#i1"><svg class="i "><use href="#i-home"/></svg>Today</a><div class="grp">Workflow</div><a class="nv on" href="#i2"><svg class="i "><use href="#i-inbox"/></svg>① Proposals<span class="cnt">08</span></a><a class="nv" href="#i3"><svg class="i "><use href="#i-layers"/></svg>② Queue</a><a class="nv" href="#i4"><svg class="i "><use href="#i-activity"/></svg>③ Projects</a><a class="nv" href="#i5"><svg class="i "><use href="#i-star"/></svg>④ Showcase</a><div class="grp">Shared</div><a class="nv" href="#s1"><svg class="i "><use href="#i-chat"/></svg>Conversations</a><a class="nv" href="#st2"><svg class="i "><use href="#i-folder"/></svg>Documents</a><div class="foot"><span class="avatar av1">MP</span><div><div class="nm">Dr. Maya Patel</div><div class="rl">Capstone Instructor</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, projects, people…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="card row between" style="padding:12px 18px;margin-bottom:22px;box-shadow:none"><div class="row" style="gap:10px"><span class="row g8" style="font-size:12.5px;font-weight:700;color:var(--primary)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--primary);color:#fff">1</span>Review proposals</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--line);color:var(--ink-3)">2</span>Plan queue</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--line);color:var(--ink-3)">3</span>Track projects</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--line);color:var(--ink-3)">4</span>Publish showcase</span></div><div class="row"><span class="small muted">After this decision: 2 more proposals waiting</span><a class="btn sm pri" href="#i2">Next proposal <svg class="i sm"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="pagehd">
+          <div><a class="crumb" href="#i1"><svg class="i sm"><use href="#i-back"/></svg> Proposals <span>/</span> <b>P-2026-034</b></a><h1>Campus Resource Finder</h1>
+            <div class="row mt8 g8"><span class="chip s-neu"><span class="dot"></span>Submitted</span><span class="tag">v1</span><span class="small faint">Jordan Lee · Student Affairs · Nov 24</span></div></div>
+          <div class="row"><span class="small faint">3 of 8</span><a class="btn sec sm"><svg class="i sm"><use href="#i-back"/></svg></a><a class="btn sec sm"><svg class="i sm"><use href="#i-arrow"/></svg></a></div>
+        </div>
+        <div class="grid g-main">
+          <div class="col g20">
+            <div class="card"><div class="bd col g20" style="padding-top:24px">
+              <div><div class="eyebrow">Problem or need</div><p class="mt4">Students navigate multiple websites to find academic support, wellness services and engagement programs, so support is hard to discover — especially for first-years.</p></div><div class="divider"></div>
+              <div class="grid g2" style="gap:24px"><div><div class="eyebrow">Who is affected</div><p class="mt4">Undergraduates (≈27k), advisors and front-desk staff.</p></div><div><div class="eyebrow">Preferred term</div><p class="mt4">Spring 2027</p></div></div><div class="divider"></div>
+              <div><div class="eyebrow">Goals</div><p class="mt4">Centralize resources, add search and filters, and make content easy for staff to update.</p></div><div class="divider"></div>
+              <div><div class="eyebrow">Expected outcome</div><p class="mt4">An accessible web app with a searchable directory and a staff content-management guide.</p></div>
+            </div></div>
+            <div class="grid g2">
+              <div class="card"><div class="hd"><div><h3>Attachments</h3></div></div><div class="bd">
+                <div class="li"><span class="ficon f-xls">XLS</span><div class="grow small"><b>Resource_List.xlsx</b><div class="tiny faint">142 rows</div></div><svg class="i sm"><use href="#i-eye"/></svg></div>
+                <div class="li"><span class="ficon f-doc">DOC</span><div class="grow small"><b>Project_Brief.docx</b><div class="tiny faint">2 pages</div></div><svg class="i sm"><use href="#i-eye"/></svg></div>
+              </div></div>
+              <div class="card" style="border:1.5px dashed var(--ai);background:#FBF8FF"><div class="hd"><div><h3 class="row g8"><span style="color:var(--ai)"><svg class="i "><use href="#i-spark"/></svg></span>AI pre-check</h3><p>Future feature · advisory only</p></div></div><div class="bd small col g8">
+                <div class="row"><span class="chip s-ok"><svg class="i sm"><use href="#i-check"/></svg></span>Clear problem &amp; affected users</div>
+                <div class="row"><span class="chip s-ok"><svg class="i sm"><use href="#i-check"/></svg></span>Outcome is measurable</div>
+                <div class="row"><span class="chip s-warn"><svg class="i sm"><use href="#i-flag"/></svg></span>No content owner named after launch</div>
+              </div></div>
+            </div>
+          </div>
+          <div class="col g20">
+            <div class="card rule"><div class="hd"><div><h3>Your review</h3><p>Shared with co-reviewers</p></div><div class="stack"><span class="avatar sm av1">MP</span><span class="avatar sm av5">RK</span></div></div>
+              <div class="bd">
+                <div class="eyebrow">Checklist</div>
+                <div class="col g8 mt8 small">
+                  <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Fits a two-semester build</div>
+                  <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Client is available to meet</div>
+                  <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Data and access are realistic</div>
+                  <div class="row"><span class="check"></span>Someone owns it after delivery</div>
+                </div>
+                <div class="eyebrow mt20">Decision</div>
+                <div class="col g8 mt8">
+                  <label class="row card" style="padding:12px 14px;box-shadow:none"><span class="radio"></span><div class="grow"><b class="small">Approve</b><div class="tiny faint">Moves to the project queue</div></div><span style="color:var(--ok)"><svg class="i sm"><use href="#i-check"/></svg></span></label>
+                  <label class="row card" style="padding:12px 14px;box-shadow:0 0 0 3px var(--warn-bg);border-color:#E9B949"><span class="radio on" style="border-color:#C28A00"></span><div class="grow"><b class="small">Request more info</b><div class="tiny faint">Flags proposal · client is notified</div></div><span style="color:var(--warn)"><svg class="i sm"><use href="#i-flag"/></svg></span></label>
+                  <label class="row card" style="padding:12px 14px;box-shadow:none"><span class="radio"></span><div class="grow"><b class="small">Not approved</b><div class="tiny faint">Client sees your reason</div></div><span style="color:var(--bad)"><svg class="i sm"><use href="#i-x"/></svg></span></label>
+                </div>
+                <div class="field mt16"><label>What do you need from the client?</label><div class="inp ta" style="min-height:96px">Who on your team will keep resource listings current after launch? Please name an owner and how often content changes.</div></div>
+                <div class="row mt12 small"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Email the client now</div>
+                <a class="btn pri mt16" href="#i1" style="width:100%;justify-content:center">Send request</a><a class="btn ghost mt8" href="#i2" style="width:100%;justify-content:center">Send &amp; open next proposal</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= I3 · PROJECT QUEUE ================= -->
+<section class="screen" id="i3" data-title="I3 · Project queue (term planning)">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Overview</div><a class="nv" href="#i1"><svg class="i "><use href="#i-home"/></svg>Today</a><div class="grp">Workflow</div><a class="nv" href="#i2"><svg class="i "><use href="#i-inbox"/></svg>① Proposals<span class="cnt">08</span></a><a class="nv on" href="#i3"><svg class="i "><use href="#i-layers"/></svg>② Queue</a><a class="nv" href="#i4"><svg class="i "><use href="#i-activity"/></svg>③ Projects</a><a class="nv" href="#i5"><svg class="i "><use href="#i-star"/></svg>④ Showcase</a><div class="grp">Shared</div><a class="nv" href="#s1"><svg class="i "><use href="#i-chat"/></svg>Conversations</a><a class="nv" href="#st2"><svg class="i "><use href="#i-folder"/></svg>Documents</a><div class="foot"><span class="avatar av1">MP</span><div><div class="nm">Dr. Maya Patel</div><div class="rl">Capstone Instructor</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search the queue…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="card row between" style="padding:12px 18px;margin-bottom:22px;box-shadow:none"><div class="row" style="gap:10px"><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--ok);color:#fff">1</span>Review proposals</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:700;color:var(--primary)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--primary);color:#fff">2</span>Plan queue</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--line);color:var(--ink-3)">3</span>Track projects</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--line);color:var(--ink-3)">4</span>Publish showcase</span></div><div class="row"><span class="small muted">Spring 2027 has 1 open slot</span><a class="btn sm pri" href="#i3">Schedule #1 <svg class="i sm"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="pagehd">
+          <div><div class="crumb">Capstone <span>/</span> <b>Project queue</b></div><h1>Project queue</h1><p>Approved ideas waiting for a team. Drag to reorder or drop onto a term.</p></div>
+          <div class="row"><div class="row g8" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:3px"><span class="btn sm pri"><svg class="i sm"><use href="#i-grid"/></svg>Board</span><span class="btn sm ghost" style="color:var(--ink-2)"><svg class="i sm"><use href="#i-list"/></svg>List</span></div><a class="btn sec"><svg class="i sm"><use href="#i-filter"/></svg>Filters</a></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 330px;gap:20px">
+          <div class="board">
+            <div class="lane"><div class="lh"><div><b>Waiting for a term</b><div class="tiny faint">Ordered by priority</div></div><span class="chip s-neu">6</span></div>
+              <div class="qc sel"><span class="gr"><svg class="i sm"><use href="#i-grip"/></svg></span><span class="pos">1</span><div class="grow"><b class="small">Campus Accessibility Map</b><div class="tiny faint">Disability Resources · approved Nov 14</div><div class="row g8 mt8"><span class="tag" style="height:20px;font-size:11px">Maps</span><span class="tag" style="height:20px;font-size:11px">2 terms</span></div></div></div>
+              <div class="qc"><span class="gr"><svg class="i sm"><use href="#i-grip"/></svg></span><span class="pos">2</span><div class="grow"><b class="small">Advising Appointment Hub</b><div class="tiny faint">Academic Advising · Nov 12</div><div class="row g8 mt8"><span class="tag" style="height:20px;font-size:11px">Scheduling</span><span class="tag" style="height:20px;font-size:11px">2 terms</span></div></div></div>
+              <div class="qc"><span class="gr"><svg class="i sm"><use href="#i-grip"/></svg></span><span class="pos">3</span><div class="grow"><b class="small">Grant Deadline Tracker</b><div class="tiny faint">Office of Research · Nov 2</div><div class="row g8 mt8"><span class="tag" style="height:20px;font-size:11px">Workflow</span></div></div></div>
+              <div class="qc"><span class="gr"><svg class="i sm"><use href="#i-grip"/></svg></span><span class="pos">4</span><div class="grow"><b class="small">Owl Pantry v2 (extension)</b><div class="tiny faint">Follow-up of a 2026 project</div><div class="row g8 mt8"><span class="tag" style="height:20px;font-size:11px">Extension</span></div></div></div>
+              <div class="qc ghost">+ 2 more</div>
+            </div>
+            <div class="lane"><div class="lh"><div><b>Spring 2027</b><div class="cap mt4"><i class="f"></i><i class="f"></i><i class="f"></i><i></i></div></div><span class="chip s-pri">3 / 4</span></div>
+              <div class="qc"><span class="gr"><svg class="i sm"><use href="#i-grip"/></svg></span><div class="grow"><b class="small">Sustainability Data Dashboard</b><div class="tiny faint">Office of Sustainability</div><div class="row g8 mt8"><span class="chip s-ok" style="height:20px">Team assigned</span></div></div></div>
+              <div class="qc"><span class="gr"><svg class="i sm"><use href="#i-grip"/></svg></span><div class="grow"><b class="small">IT Service Request Tracker</b><div class="tiny faint">ITS Help Desk</div><div class="row g8 mt8"><span class="chip s-ok" style="height:20px">Team assigned</span></div></div></div>
+              <div class="qc"><span class="gr"><svg class="i sm"><use href="#i-grip"/></svg></span><div class="grow"><b class="small">Study Abroad Checklist</b><div class="tiny faint">Education Abroad</div><div class="row g8 mt8"><span class="chip s-warn" style="height:20px">Needs team</span></div></div></div>
+              <div class="qc ghost">Drop here · 1 slot open</div>
+            </div>
+            <div class="lane"><div class="lh"><div><b>Fall 2027</b><div class="cap mt4"><i class="f"></i><i></i><i></i><i></i></div></div><span class="chip s-pri">1 / 4</span></div>
+              <div class="qc"><span class="gr"><svg class="i sm"><use href="#i-grip"/></svg></span><div class="grow"><b class="small">Research Volunteer Portal</b><div class="tiny faint">Office of Research</div><div class="row g8 mt8"><span class="chip s-neu" style="height:20px">Planned</span></div></div></div>
+              <div class="qc ghost">Drop here · 3 slots open</div>
+            </div>
+          </div>
+          <div class="card rule"><div class="hd"><div><div class="eyebrow">Queue #1</div><h3 style="margin-top:4px">Campus Accessibility Map</h3><p>Disability Resources · Dr. A. Brooks</p></div></div>
+            <div class="bd">
+              <div class="col g12 small">
+                <div class="row between"><span class="faint">Approved</span><b>Nov 14, 2026</b></div>
+                <div class="row between"><span class="faint">Client prefers</span><b>Spring 2027</b></div>
+                <div class="row between"><span class="faint">Planned length</span><b>2 semesters</b></div>
+                <div class="row between"><span class="faint">In queue</span><b>16 days</b></div>
+              </div>
+              <div class="field mt20"><label>Target term</label><div class="inp">Spring 2027 · 1 slot left<span style="margin-left:auto"><svg class="i sm"><use href="#i-down"/></svg></span></div></div>
+              <div class="field mt16"><label>Planning note</label><div class="inp ta" style="min-height:70px">Good fit for a team with GIS interest. Client is flexible.</div></div>
+              <div class="eyebrow mt20">Queue history</div>
+              <div class="tl mt8">
+                <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt small">Moved to position 1</div><div class="ds">Nov 26 · Dr. Patel</div></div>
+                <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt small">Added to queue</div><div class="ds">Nov 14 · from approval</div></div>
+              </div>
+              <div class="row mt8"><a class="btn pri grow" style="justify-content:center">Schedule for Spring 2027</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= I4 · PROJECT TRACKER ================= -->
+<section class="screen" id="i4" data-title="I4 · Active project tracker + sign-off">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Overview</div><a class="nv" href="#i1"><svg class="i "><use href="#i-home"/></svg>Today</a><div class="grp">Workflow</div><a class="nv" href="#i2"><svg class="i "><use href="#i-inbox"/></svg>① Proposals<span class="cnt">08</span></a><a class="nv" href="#i3"><svg class="i "><use href="#i-layers"/></svg>② Queue</a><a class="nv on" href="#i4"><svg class="i "><use href="#i-activity"/></svg>③ Projects</a><a class="nv" href="#i5"><svg class="i "><use href="#i-star"/></svg>④ Showcase</a><div class="grp">Shared</div><a class="nv" href="#s1"><svg class="i "><use href="#i-chat"/></svg>Conversations</a><a class="nv" href="#st2"><svg class="i "><use href="#i-folder"/></svg>Documents</a><div class="foot"><span class="avatar av1">MP</span><div><div class="nm">Dr. Maya Patel</div><div class="rl">Capstone Instructor</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search proposals, projects, people…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="card row between" style="padding:12px 18px;margin-bottom:22px;box-shadow:none"><div class="row" style="gap:10px"><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--ok);color:#fff">1</span>Review proposals</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--ok);color:#fff">2</span>Plan queue</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:700;color:var(--primary)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--primary);color:#fff">3</span>Track projects</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--line);color:var(--ink-3)">4</span>Publish showcase</span></div><div class="row"><span class="small muted">Next milestone: Data model · Mar 20</span><a class="btn sm pri" href="#i4">Remind team <svg class="i sm"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="pagehd">
+          <div><a class="crumb" href="#i1"><svg class="i sm"><use href="#i-back"/></svg> Active projects <span>/</span> <b>PRJ-2026-07</b></a><h1>Sustainability Data Dashboard</h1>
+            <div class="row mt8 g8"><span class="chip s-info"><span class="dot"></span>Design</span><span class="tag">Spring 2027 – Fall 2027</span><span class="small faint">Client: Office of Sustainability</span></div></div>
+          <div class="row"><a class="btn sec" href="#s1"><svg class="i sm"><use href="#i-chat"/></svg>Conversation</a><a class="btn pri"><svg class="i sm"><use href="#i-edit"/></svg>Update status</a></div>
+        </div>
+        <div class="card"><div class="bd" style="padding-top:22px"><div class="phase">
+          <div class="ph done"><div class="b"></div><div class="l">Queued</div></div><div class="ph done"><div class="b"></div><div class="l">Team assigned</div></div><div class="ph cur"><div class="b"></div><div class="l">Design · Sem 1</div></div><div class="ph"><div class="b"></div><div class="l">Development · Sem 2</div></div><div class="ph"><div class="b"></div><div class="l">Delivered</div></div><div class="ph"><div class="b"></div><div class="l">Signed off</div></div>
+        </div></div></div>
+        <div class="grid g-main mt20">
+          <div class="col g20">
+            <div class="card"><div class="hd"><div><h3>Milestones</h3><p>Semester 1 · Design</p></div></div><div class="bd">
+              <div class="li"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><div class="grow"><b class="small">Statement of work signed</b><div class="tiny faint">Feb 6</div></div><span class="chip s-ok">Done</span></div>
+              <div class="li"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><div class="grow"><b class="small">Use case &amp; user stories</b><div class="tiny faint">Feb 27</div></div><span class="chip s-ok">Done</span></div>
+              <div class="li"><span class="check"></span><div class="grow"><b class="small">Data model</b><div class="tiny faint">Due Mar 20</div></div><span class="chip s-warn">Due in 4 days</span></div>
+              <div class="li"><span class="check"></span><div class="grow"><b class="small">Clickable prototype</b><div class="tiny faint">Due Apr 17</div></div><span class="chip s-neu">Upcoming</span></div>
+              <div class="li"><span class="check"></span><div class="grow"><b class="small">Design review with client</b><div class="tiny faint">Due May 1</div></div><span class="chip s-neu">Upcoming</span></div>
+            </div></div>
+            <div class="card"><div class="hd"><div><h3>Status history</h3></div></div><div class="bd"><div class="tl">
+              <div class="it cur p"><span class="nd"></span><div class="tt">Design</div><div class="ds">Jan 20, 2027 · Spring 2027 · Dr. Patel</div></div>
+              <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt">Team assigned — Team Kestrel</div><div class="ds">Dec 10, 2026</div></div>
+              <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="tt">Queued</div><div class="ds">Oct 30, 2026 · from proposal P-2026-018</div></div>
+            </div></div></div>
+          </div>
+          <div class="col g20">
+            <div class="card rule"><div class="hd"><div><h3>Team Kestrel</h3><p>CIS 4296 · Section 002</p></div><span class="link">Manage</span></div><div class="bd col g12 small">
+              <div class="row"><span class="avatar sm av4">AT</span><div class="grow"><b>Ava Thompson</b><div class="tiny faint">Project lead</div></div></div>
+              <div class="row"><span class="avatar sm av2">MG</span><div class="grow"><b>Marcus Green</b><div class="tiny faint">Back end</div></div></div>
+              <div class="row"><span class="avatar sm av6">PS</span><div class="grow"><b>Priya Shah</b><div class="tiny faint">Front end</div></div></div>
+              <div class="row"><span class="avatar sm av3">DO</span><div class="grow"><b>Daniel Ortiz</b><div class="tiny faint">QA · student worker</div></div><span class="chip s-neu" style="height:20px">Access to Aug 31</span></div>
+            </div></div>
+            <div class="card"><div class="hd"><div><h3>Sign-off</h3><p>Both needed before publishing</p></div></div><div class="bd col g12">
+              <div class="row card" style="padding:12px 14px;box-shadow:none"><span class="avatar sm av1">MP</span><div class="grow small"><b>Instructor</b><div class="tiny faint">Dr. Maya Patel</div></div><span class="chip s-neu">Not yet</span></div>
+              <div class="row card" style="padding:12px 14px;box-shadow:none"><span class="avatar sm av2">OS</span><div class="grow small"><b>Client</b><div class="tiny faint">Office of Sustainability</div></div><span class="chip s-neu">Not yet</span></div>
+              <div class="tiny faint">Unlocks when status reaches Delivered.</div>
+            </div></div>
+            <div class="card"><div class="hd"><div><h3>Latest documents</h3></div><a class="link" href="#st2">All</a></div><div class="bd">
+              <div class="li"><span class="ficon f-pdf">PDF</span><div class="grow small"><b>SOW_Signed.pdf</b><div class="tiny faint">SOW · Feb 6</div></div></div>
+              <div class="li"><span class="ficon f-img">PNG</span><div class="grow small"><b>Use_Case_v2.png</b><div class="tiny faint">Diagram · Feb 27</div></div></div>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= I5 · SHOWCASE MANAGER ================= -->
+<section class="screen" id="i5" data-title="I5 · Showcase manager (publish)">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">Overview</div><a class="nv" href="#i1"><svg class="i "><use href="#i-home"/></svg>Today</a><div class="grp">Workflow</div><a class="nv" href="#i2"><svg class="i "><use href="#i-inbox"/></svg>① Proposals<span class="cnt">08</span></a><a class="nv" href="#i3"><svg class="i "><use href="#i-layers"/></svg>② Queue</a><a class="nv" href="#i4"><svg class="i "><use href="#i-activity"/></svg>③ Projects</a><a class="nv on" href="#i5"><svg class="i "><use href="#i-star"/></svg>④ Showcase</a><div class="grp">Shared</div><a class="nv" href="#s1"><svg class="i "><use href="#i-chat"/></svg>Conversations</a><a class="nv" href="#st2"><svg class="i "><use href="#i-folder"/></svg>Documents</a><div class="foot"><span class="avatar av1">MP</span><div><div class="nm">Dr. Maya Patel</div><div class="rl">Capstone Instructor</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search delivered projects…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="card row between" style="padding:12px 18px;margin-bottom:22px;box-shadow:none"><div class="row" style="gap:10px"><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--ok);color:#fff">1</span>Review proposals</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--ok);color:#fff">2</span>Plan queue</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:500;color:var(--ink-3)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--ok);color:#fff">3</span>Track projects</span><span style="width:24px;height:2px;background:var(--line)"></span><span class="row g8" style="font-size:12.5px;font-weight:700;color:var(--primary)"><span class="avatar sm" style="width:22px;height:22px;font-size:10px;background:var(--primary);color:#fff">4</span>Publish showcase</span></div><div class="row"><span class="small muted">1 project ready to publish</span><a class="btn sm pri" href="#i5">Publish <svg class="i sm"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="pagehd">
+          <div><div class="crumb">Library <span>/</span> <b>Showcase manager</b></div><h1>Showcase manager</h1><p>Choose which delivered projects the public sees, and in what order.</p></div>
+          <a class="btn sec" href="#p1"><svg class="i sm"><use href="#i-ext"/></svg>View public site</a>
+        </div>
+        <div class="grid g-main">
+          <div class="card" style="overflow:hidden"><div class="hd" style="padding-bottom:16px"><div><h3>Delivered projects</h3><p>Only projects with both sign-offs can be published</p></div><div class="row"><span class="filter on">All</span><span class="filter">Published</span><span class="filter">Not published</span></div></div>
+            <table class="tbl">
+              <tr><th style="width:40px"></th><th>Project</th><th>Sign-offs</th><th>Order</th><th>Published</th></tr>
+              <tr class="hl"><td class="faint"><svg class="i sm"><use href="#i-grip"/></svg></td><td><div class="row"><div style="width:64px;height:42px;border-radius:6px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div><div class="t">Owl Pantry Inventory</div><div class="s">Spring 2026 · Student Affairs</div></div></div></td><td><span class="chip s-ok"><svg class="i sm"><use href="#i-check"/></svg>2 / 2</span></td><td>1</td><td><span class="toggle on"></span></td></tr>
+              <tr><td class="faint"><svg class="i sm"><use href="#i-grip"/></svg></td><td><div class="row"><div style="width:64px;height:42px;border-radius:6px;overflow:hidden"><div class="thumb t2"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div><div class="t">Lab Safety Training Tracker</div><div class="s">Spring 2026 · CST</div></div></div></td><td><span class="chip s-ok"><svg class="i sm"><use href="#i-check"/></svg>2 / 2</span></td><td>2</td><td><span class="toggle on"></span></td></tr>
+              <tr><td class="faint"><svg class="i sm"><use href="#i-grip"/></svg></td><td><div class="row"><div style="width:64px;height:42px;border-radius:6px;overflow:hidden"><div class="thumb t3"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div><div class="t">Alumni Mentor Match</div><div class="s">Fall 2025 · Alumni Relations</div></div></div></td><td><span class="chip s-ok"><svg class="i sm"><use href="#i-check"/></svg>2 / 2</span></td><td>3</td><td><span class="toggle on"></span></td></tr>
+              <tr><td class="faint"><svg class="i sm"><use href="#i-grip"/></svg></td><td><div class="row"><div style="width:64px;height:42px;border-radius:6px;overflow:hidden"><div class="thumb t5"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i><i style="height:80%"></i></div></div></div></div><div><div class="t">Parking Permit Assistant</div><div class="s">Fall 2025 · Parking Services</div></div></div></td><td><span class="chip s-ok"><svg class="i sm"><use href="#i-check"/></svg>2 / 2</span></td><td>—</td><td><span class="toggle"></span></td></tr>
+              <tr><td class="faint"><svg class="i sm"><use href="#i-grip"/></svg></td><td><div class="row"><div style="width:64px;height:42px;border-radius:6px;overflow:hidden"><div class="thumb t4"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div><div class="t">IT Service Request Tracker</div><div class="s">Fall 2026 · ITS</div></div></div></td><td><span class="chip s-warn">1 / 2 · client</span></td><td>—</td><td><span class="toggle" style="opacity:.4"></span></td></tr>
+            </table>
+          </div>
+          <div class="col g20">
+            <div class="card rule"><div class="hd"><div><h3>Public listing</h3><p>Owl Pantry Inventory</p></div></div><div class="bd col g16">
+              <div class="field"><label>Display title</label><div class="inp">Owl Pantry Inventory</div></div>
+              <div class="field"><label>Public summary</label><div class="inp ta" style="min-height:72px">Real-time stock tracking and donation intake for the campus food pantry.</div></div>
+              <div class="field"><label>Thumbnail</label><div class="row"><div style="width:90px;height:58px;border-radius:6px;overflow:hidden"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><a class="btn sm sec"><svg class="i sm"><use href="#i-upload"/></svg>Replace</a></div></div>
+              <div class="field"><label>Public documents</label><div class="col g8 small"><div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>User manual</div><div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Final presentation</div><div class="row"><span class="check"></span>Support manual <span class="faint">(internal)</span></div></div></div>
+            </div></div>
+            <div class="card" style="overflow:hidden"><div class="hd"><div><div class="eyebrow">Preview</div></div></div><div class="bd"><div class="card" style="overflow:hidden"><div style="height:120px"><div class="thumb t1"><div class="win"><div class="tb"><i></i><i></i><i></i></div><div class="l c w4"></div><div class="l w8"></div><div class="l w6"></div><div class="blk"><i></i><i></i><i></i></div></div></div></div><div style="padding:12px 14px"><b class="disp" style="font-size:15px">Owl Pantry Inventory</b><div class="tiny faint">Student Affairs · Spring 2026</div></div></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ST1 · STUDENT HOME ================= -->
+<section class="screen" id="st1" data-title="ST1 · Student — my project">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">My work</div><a class="nv on" href="#st1"><svg class="i "><use href="#i-home"/></svg>My project</a><a class="nv" href="#st3"><svg class="i "><use href="#i-check"/></svg>Team tasks<span class="cnt">3</span></a><a class="nv" href="#st4"><svg class="i "><use href="#i-flag"/></svg>Milestones</a><a class="nv" href="#st2"><svg class="i "><use href="#i-folder"/></svg>Documents</a><a class="nv" href="#s1"><svg class="i "><use href="#i-chat"/></svg>Conversations</a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><div class="foot"><span class="avatar av4">AT</span><div><div class="nm">Ava Thompson</div><div class="rl">Student · Team Kestrel</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search documents, comments…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="card hero" style="padding:32px 36px;background:var(--hero-bg);color:var(--hero-ink);border:0;overflow:hidden">
+          <div class="row between" style="align-items:flex-start">
+            <div><div class="eyebrow" style="color:var(--accent)">Team Kestrel · Spring 2027</div><h1 class="disp" style="font-size:34px;margin-top:6px">Sustainability Data Dashboard</h1><p style="color:var(--hero-muted);margin-top:6px;max-width:620px">Help the Office of Sustainability track energy and waste data across campus buildings and share progress publicly.</p></div>
+            <span class="chip s-info" style="height:30px;padding:0 14px">Semester 1 of 2 · Design</span>
+          </div>
+          <div class="row mt24 g16"><a class="btn acc" href="#st2"><svg class="i sm"><use href="#i-upload"/></svg>Upload deliverable</a><a class="btn light" href="#s1"><svg class="i sm"><use href="#i-chat"/></svg>Message client</a><a class="btn light"><svg class="i sm"><use href="#i-git"/></svg>Repository</a></div>
+        </div>
+        <div class="grid g-main mt20">
+          <div class="col g20">
+            <div class="card"><div class="hd"><div><h3>Up next</h3><p>Deliverables due this semester</p></div></div><div class="bd">
+              <div class="li"><span class="ficon f-img">DM</span><div class="grow"><b class="small">Data model</b><div class="tiny faint">Diagram · reviewed by Dr. Patel</div></div><span class="chip s-warn"><svg class="i sm"><use href="#i-clock"/></svg>Due Mar 20</span><a class="btn sm pri" href="#st2">Upload</a></div>
+              <div class="li"><span class="ficon f-doc">PR</span><div class="grow"><b class="small">Clickable prototype</b><div class="tiny faint">Deliverable</div></div><span class="chip s-neu">Apr 17</span><a class="btn sm sec" href="#st4">Details</a></div>
+              <div class="li"><span class="ficon f-ppt">DR</span><div class="grow"><b class="small">Design review with client</b><div class="tiny faint">Meeting + slides</div></div><span class="chip s-neu">May 1</span><a class="btn sm sec" href="#st4">Details</a></div>
+            </div></div>
+            <div class="card"><div class="hd"><div><h3>Recent conversation</h3></div><a class="link" href="#s1">Open all <svg class="i sm"><use href="#i-ext"/></svg></a></div><div class="bd col g16">
+              <div class="cm"><span class="avatar sm av2">OS</span><div class="bub"><div class="who"><b>Office of Sustainability</b><span class="faint small">Client · Mar 12</span></div><div class="txt">Attached the building meter export — 2 years of monthly data.</div></div></div>
+              <div class="cm"><span class="avatar sm av1">MP</span><div class="bub"><div class="who"><b>Dr. Maya Patel</b><span class="faint small">Instructor · Mar 11</span></div><div class="txt">Nice use-case diagram. Please add the public visitor actor before the data model.</div></div></div>
+            </div></div>
+          </div>
+          <div class="col g20">
+            <div class="card rule"><div class="hd"><div><h3>Progress</h3></div></div><div class="bd">
+              <div class="phase"><div class="ph done"><div class="b"></div><div class="l">Assigned</div></div><div class="ph cur"><div class="b"></div><div class="l">Design</div></div><div class="ph"><div class="b"></div><div class="l">Build</div></div><div class="ph"><div class="b"></div><div class="l">Deliver</div></div></div>
+              <div class="row between small mt20"><span class="faint">Milestones done</span><b>2 of 5</b></div>
+            </div></div>
+            <div class="card"><div class="hd"><div><h3>People</h3></div></div><div class="bd col g12 small">
+              <div class="row"><span class="avatar sm av2">OS</span><div class="grow"><b>Lena Ward</b><div class="tiny faint">Client · Sustainability</div></div><svg class="i sm"><use href="#i-mail"/></svg></div>
+              <div class="row"><span class="avatar sm av1">MP</span><div class="grow"><b>Dr. Maya Patel</b><div class="tiny faint">Instructor</div></div><svg class="i sm"><use href="#i-mail"/></svg></div>
+              <div class="divider"></div>
+              <div class="row"><div class="stack"><span class="avatar sm av4">AT</span><span class="avatar sm av2">MG</span><span class="avatar sm av6">PS</span><span class="avatar sm av3">DO</span></div><span class="faint">Team Kestrel · 4 members</span></div>
+            </div></div>
+            <div class="banner info small"><span class="ic"><svg class="i sm"><use href="#i-info"/></svg></span><div>Your project access runs through <b>Dec 18, 2027</b>.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ST2 · DOCUMENTS ================= -->
+<section class="screen" id="st2" data-title="ST2 · Documents and deliverables">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">My work</div><a class="nv" href="#st1"><svg class="i "><use href="#i-home"/></svg>My project</a><a class="nv" href="#st3"><svg class="i "><use href="#i-check"/></svg>Team tasks<span class="cnt">3</span></a><a class="nv" href="#st4"><svg class="i "><use href="#i-flag"/></svg>Milestones</a><a class="nv on" href="#st2"><svg class="i "><use href="#i-folder"/></svg>Documents</a><a class="nv" href="#s1"><svg class="i "><use href="#i-chat"/></svg>Conversations</a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><div class="foot"><span class="avatar av4">AT</span><div><div class="nm">Ava Thompson</div><div class="rl">Student · Team Kestrel</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search documents…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd"><div><div class="crumb">Sustainability Data Dashboard <span>/</span> <b>Documents</b></div><h1>Documents &amp; deliverables</h1><p>Everything stays here after the semester ends, for future teams and support.</p></div></div>
+        <div class="grid g-main">
+          <div class="col g20">
+            <div class="card" style="border:2px dashed var(--line);box-shadow:none;background:var(--surface)"><div class="bd" style="padding:28px;display:flex;align-items:center;gap:24px">
+              <span class="ficon" style="width:56px;height:56px;border-radius:16px;background:var(--primary-soft);color:var(--primary)"><svg class="i xl"><use href="#i-upload"/></svg></span>
+              <div class="grow"><b style="font-size:16px">Drop files here or browse</b><div class="small faint">PDF, DOCX, PPTX, XLSX, PNG · up to 15 MB each</div></div>
+              <div class="field" style="width:200px"><label>Document type</label><div class="inp">Diagram<span style="margin-left:auto"><svg class="i sm"><use href="#i-down"/></svg></span></div></div>
+            </div></div>
+            <div class="card" style="overflow:hidden"><div class="hd" style="padding-bottom:16px"><div><h3>All documents</h3></div><div class="row g8"><span class="filter on">All</span><span class="filter">SOW</span><span class="filter">Diagram</span><span class="filter">Deliverable</span><span class="filter">Manuals</span></div></div>
+              <table class="tbl">
+                <tr><th>Name</th><th>Type</th><th>Uploaded by</th><th>Date</th><th></th></tr>
+                <tr class="hl"><td><div class="row"><span class="ficon f-img">PNG</span><div><div class="t">Data_Model_v1.png</div><div class="s">1.4 MB · uploading 72%</div><div class="bar mt4" style="width:160px"><span style="width:72%"></span></div></div></div></td><td><span class="chip s-pri">Diagram</span></td><td class="small">Ava T.</td><td class="small muted">Now</td><td class="faint"><svg class="i sm"><use href="#i-x"/></svg></td></tr>
+                <tr><td><div class="row"><span class="ficon f-img">PNG</span><div><div class="t">Use_Case_v2.png</div><div class="s">820 KB</div></div></div></td><td><span class="chip s-pri">Diagram</span></td><td class="small">Priya S.</td><td class="small muted">Feb 27</td><td class="faint"><svg class="i sm"><use href="#i-dots"/></svg></td></tr>
+                <tr><td><div class="row"><span class="ficon f-xls">XLS</span><div><div class="t">User_Stories.xlsx</div><div class="s">64 KB</div></div></div></td><td><span class="chip s-acc">Deliverable</span></td><td class="small">Marcus G.</td><td class="small muted">Feb 27</td><td class="faint"><svg class="i sm"><use href="#i-dots"/></svg></td></tr>
+                <tr><td><div class="row"><span class="ficon f-pdf">PDF</span><div><div class="t">SOW_Signed.pdf</div><div class="s">310 KB · signed by client</div></div></div></td><td><span class="chip s-ok">SOW</span></td><td class="small">Ava T.</td><td class="small muted">Feb 6</td><td class="faint"><svg class="i sm"><use href="#i-dots"/></svg></td></tr>
+                <tr><td><div class="row"><span class="ficon f-xls">XLS</span><div><div class="t">Building_Meter_Export.xlsx</div><div class="s">2.2 MB · from client</div></div></div></td><td><span class="chip s-neu">Supporting file</span></td><td class="small">Lena W.</td><td class="small muted">Mar 12</td><td class="faint"><svg class="i sm"><use href="#i-dots"/></svg></td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="col g20">
+            <div class="card rule"><div class="hd"><div><h3>Needed for sign-off</h3><p>3 of 6 uploaded</p></div></div><div class="bd col g12 small">
+              <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><span class="grow">Statement of work</span><span class="chip s-ok">SOW</span></div>
+              <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><span class="grow">Use case diagram</span><span class="chip s-ok">Diagram</span></div>
+              <div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span><span class="grow">User stories</span><span class="chip s-ok">Deliverable</span></div>
+              <div class="row"><span class="check"></span><span class="grow">Data model</span><span class="chip s-warn">Mar 20</span></div>
+              <div class="row"><span class="check"></span><span class="grow">User manual</span><span class="chip s-neu">Sem 2</span></div>
+              <div class="row"><span class="check"></span><span class="grow">Support manual</span><span class="chip s-neu">Sem 2</span></div>
+            </div></div>
+            <div class="card"><div class="hd"><div><h3>From earlier teams</h3><p>Related past projects</p></div></div><div class="bd">
+              <div class="li"><span class="ficon f-pdf">PDF</span><div class="grow small"><b>Energy Dashboard (2024) — Support manual</b><div class="tiny faint">Read-only</div></div></div>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ST3 · TEAM TASKS ================= -->
+<section class="screen" id="st3" data-title="ST3 · Student — Team tasks">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">My work</div><a class="nv" href="#st1"><svg class="i "><use href="#i-home"/></svg>My project</a><a class="nv on" href="#st3"><svg class="i "><use href="#i-check"/></svg>Team tasks<span class="cnt">3</span></a><a class="nv" href="#st4"><svg class="i "><use href="#i-flag"/></svg>Milestones</a><a class="nv" href="#st2"><svg class="i "><use href="#i-folder"/></svg>Documents</a><a class="nv" href="#s1"><svg class="i "><use href="#i-chat"/></svg>Conversations</a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><div class="foot"><span class="avatar av4">AT</span><div><div class="nm">Ava Thompson</div><div class="rl">Student · Team Kestrel</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd"><div><div class="crumb">Sustainability Data Dashboard <span>/</span> <b>Team tasks</b></div><h1>Team tasks</h1><p>Sprint 3 · Mar 10 – Mar 21 · working toward <b>Data model (due Mar 20)</b></p></div>
+          <div class="row"><div class="row g8"><span class="filter on">Everyone</span><span class="filter">Mine · 3</span></div><a class="btn pri"><svg class="i sm"><use href="#i-plus"/></svg>Add task</a></div></div>
+        <div class="card row between" style="padding:14px 20px;margin-bottom:20px;box-shadow:none"><div class="row g16 small"><b>Sprint progress</b><div class="bar" style="width:320px"><span style="width:55%"></span></div><span class="faint">6 of 11 tasks done</span></div><span class="small muted">4 days left</span></div>
+        <div class="board" style="grid-template-columns:1fr 1fr 1fr">
+          <div class="lane"><div class="lh"><b>To do</b><span class="chip s-neu">3</span></div><div class="qc" style="flex-direction:column;gap:8px"><div class="row between"><span class="tag" style="height:20px;font-size:11px">Data model</span><span class="tiny faint">Mar 18</span></div><b class="small">Draft ERD for meter readings</b><div class="row between"><span class="avatar sm av4">AT</span><span class="faint"><svg class="i sm"><use href="#i-chat"/></svg></span></div></div><div class="qc" style="flex-direction:column;gap:8px"><div class="row between"><span class="tag" style="height:20px;font-size:11px">Client</span><span class="tiny faint">Mar 14</span></div><b class="small">List questions for client meeting</b><div class="row between"><span class="avatar sm av2">MG</span><span class="faint"><svg class="i sm"><use href="#i-chat"/></svg></span></div></div><div class="qc" style="flex-direction:column;gap:8px"><div class="row between"><span class="tag" style="height:20px;font-size:11px">Docs</span><span class="tiny faint">Mar 20</span></div><b class="small">Write data dictionary</b><div class="row between"><span class="avatar sm av3">DO</span><span class="faint"><svg class="i sm"><use href="#i-chat"/></svg></span></div></div><div class="qc ghost">+ Add task</div></div>
+          <div class="lane"><div class="lh"><b>In progress</b><span class="chip s-info">2</span></div><div class="qc" style="flex-direction:column;gap:8px"><div class="row between"><span class="tag" style="height:20px;font-size:11px">Data</span><span class="tiny faint">Mar 15</span></div><b class="small">Clean the building meter export</b><div class="bar"><span style="width:60%"></span></div><div class="row between"><span class="avatar sm av6">PS</span><span class="faint"><svg class="i sm"><use href="#i-chat"/></svg></span></div></div><div class="qc" style="flex-direction:column;gap:8px"><div class="row between"><span class="tag" style="height:20px;font-size:11px">Design</span><span class="tiny faint">Mar 17</span></div><b class="small">Wireframe the public dashboard</b><div class="bar"><span style="width:30%"></span></div><div class="row between"><span class="avatar sm av4">AT</span><span class="faint"><svg class="i sm"><use href="#i-chat"/></svg></span></div></div></div>
+          <div class="lane"><div class="lh"><b>Done</b><span class="chip s-ok">6</span></div><div class="qc" style="flex-direction:column;gap:8px"><div class="row between"><span class="tag" style="height:20px;font-size:11px">Design</span><span class="tiny faint">Feb 27</span></div><b class="small">Use case diagram v2</b><span class="chip s-ok" style="height:20px;align-self:flex-start">Accepted by instructor</span><div class="row between"><span class="avatar sm av6">PS</span><span class="faint"><svg class="i sm"><use href="#i-chat"/></svg></span></div></div><div class="qc" style="flex-direction:column;gap:8px"><div class="row between"><span class="tag" style="height:20px;font-size:11px">Docs</span><span class="tiny faint">Feb 27</span></div><b class="small">User stories (25)</b><div class="row between"><span class="avatar sm av2">MG</span><span class="faint"><svg class="i sm"><use href="#i-chat"/></svg></span></div></div><div class="qc ghost">+ 4 more done</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ST4 · MILESTONES ================= -->
+<section class="screen" id="st4" data-title="ST4 · Student — Milestones and feedback">
+  <div class="app">
+    <aside class="side"><div class="brand"><div class="logo-tile"><img src="css/img/metis-logo.png" alt="METIS"></div><div class="wm"><b>Cognis</b><span>IS&amp;T SHOWCASE</span></div></div><div class="grp">My work</div><a class="nv" href="#st1"><svg class="i "><use href="#i-home"/></svg>My project</a><a class="nv" href="#st3"><svg class="i "><use href="#i-check"/></svg>Team tasks<span class="cnt">3</span></a><a class="nv on" href="#st4"><svg class="i "><use href="#i-flag"/></svg>Milestones</a><a class="nv" href="#st2"><svg class="i "><use href="#i-folder"/></svg>Documents</a><a class="nv" href="#s1"><svg class="i "><use href="#i-chat"/></svg>Conversations</a><div class="grp">Program</div><a class="nv" href="#p1"><svg class="i "><use href="#i-star"/></svg>Public showcase</a><div class="foot"><span class="avatar av4">AT</span><div><div class="nm">Ava Thompson</div><div class="rl">Student · Team Kestrel</div></div><a href="#a1" style="margin-left:auto;color:var(--nav-muted)"><svg class="i sm"><use href="#i-logout"/></svg></a></div></aside>
+    <div class="main"><header class="topbar"><div class="search"><svg class="i sm"><use href="#i-search"/></svg>Search…<span class="kbd">Ctrl K</span></div><div class="grow"></div><div class="term"><svg class="i sm"><use href="#i-cal"/></svg>Fall 2026<svg class="i sm"><use href="#i-down"/></svg></div><div class="bell"><svg class="i "><use href="#i-bell"/></svg></div></header>
+      <div class="content">
+        <div class="pagehd"><div><div class="crumb">Sustainability Data Dashboard <span>/</span> <b>Milestones</b></div><h1>Milestones &amp; feedback</h1><p>Everything your team owes this year, and what your instructor and client said about it.</p></div>
+          <a class="btn pri" href="#st2"><svg class="i sm"><use href="#i-upload"/></svg>Submit a deliverable</a></div>
+        <div class="grid g-main">
+          <div class="card"><div class="hd"><div><h3>Semester 1 · Design</h3><p>3 of 5 accepted</p></div></div><div class="bd"><div class="tl">
+            <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="row between"><div class="tt">Statement of work</div><span class="chip s-ok">Accepted</span></div><div class="ds">Submitted Feb 6 · SOW_Signed.pdf</div></div>
+            <div class="it done"><span class="nd"><svg class="i "><use href="#i-check"/></svg></span><div class="row between"><div class="tt">Use case &amp; user stories</div><span class="chip s-ok">Accepted</span></div><div class="ds">Submitted Feb 27</div>
+              <div class="cm mt8"><span class="avatar sm av1">MP</span><div class="bub" style="padding:8px 12px"><div class="txt small">Nice diagram. Add the public visitor actor before the data model.</div></div></div></div>
+            <div class="it cur"><span class="nd"></span><div class="row between"><div class="tt">Data model</div><span class="chip s-warn">Due Mar 20</span></div><div class="ds">Not submitted yet · 4 tasks in this sprint</div><a class="btn sm pri mt8" href="#st2">Upload</a></div>
+            <div class="it"><span class="nd"></span><div class="row between"><div class="tt">Clickable prototype</div><span class="chip s-neu">Apr 17</span></div><div class="ds">Reviewed with the client</div></div>
+            <div class="it"><span class="nd"></span><div class="row between"><div class="tt">Design review with client</div><span class="chip s-neu">May 1</span></div><div class="ds">Meeting + slides · ends Semester 1</div></div>
+          </div></div></div>
+          <div class="col g20">
+            <div class="card rule"><div class="hd"><div><h3>Next client meeting</h3></div></div><div class="bd small">
+              <div class="row"><span class="ficon" style="width:44px;height:44px;border-radius:12px;background:var(--primary-soft);color:var(--primary)"><svg class="i "><use href="#i-cal"/></svg></span><div><b>Thu, Mar 14 · 2:00 PM</b><div class="tiny faint">Office of Sustainability · 30 min</div></div></div>
+              <div class="eyebrow mt16">Agenda</div><div class="col g8 mt8"><div class="row"><span class="check on"><svg class="i "><use href="#i-check"/></svg></span>Confirm meter data fields</div><div class="row"><span class="check"></span>Who updates the public page?</div></div>
+              <a class="link mt12" href="#s1">Message client <svg class="i sm"><use href="#i-ext"/></svg></a></div></div>
+            <div class="card"><div class="hd"><div><h3>Sign-off at the end</h3></div></div><div class="bd col g8 small">
+              <div class="row between"><span>Instructor sign-off</span><span class="chip s-neu">After delivery</span></div>
+              <div class="row between"><span>Client sign-off</span><span class="chip s-neu">After delivery</span></div>
+              <p class="tiny faint mt4">Both are needed before your project appears in the public showcase.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<script src="js/viewer.js"></script>
+</body>
+</html>
